@@ -54,6 +54,7 @@ import {
 } from "lucide-react";
 
 import { HeroSection } from "@/components/hero-section";
+import { HomeQuickLinks } from "@/components/home-quick-links";
 
 // ===== Sector feature list (top 9) =====
 const TOP_SECTORS = [
@@ -104,17 +105,17 @@ const PILLARS = [
   {
     icon: Compass,
     title: "Research-grade intelligence",
-    desc: "Curated research on Tanzania's 18 priority sectors. Every guide is written by domain experts and refreshed quarterly.",
+    desc: "Explore practical introductions to Tanzania's business, travel and lifestyle sectors.",
   },
   {
     icon: Shield,
     title: "Compliance-first",
-    desc: "We never replace a licensed attorney or accountant. We organize the complexity so your professional becomes 10x faster.",
+    desc: "Use our guides as a starting point, then confirm important decisions with a qualified professional.",
   },
   {
     icon: Sparkles,
     title: "Structured for decisions",
-    desc: "Information architecture designed for high-stakes decisions. Named agencies, real fees, actual timelines.",
+    desc: "Find relevant institutions, practical steps and context to help you plan your next move.",
   },
 ];
 
@@ -148,6 +149,7 @@ export function HomePageClient() {
     <>
       <main className="overflow-x-hidden bg-tanzania-50 dark:bg-kilimanjaro-950">
         <HeroSection />
+        <HomeQuickLinks />
 
         {/* ============== MARQUEE — SECTORS ============== */}
         <section className="relative py-4 border-y border-kilimanjaro-900/10 dark:border-tanzania-50/10 overflow-hidden bg-tanzania-100/40 dark:bg-kilimanjaro-900/40">

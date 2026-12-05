@@ -621,3 +621,8 @@ button, [role="button"], .touch-target { min-height: 44px; min-width: 44px; }
     z-index: 9999;
   }
 }
+/* Consistent keyboard focus across the portal, without changing mouse interactions. */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #2b87df;
+  outline-offset: 3px;
+}

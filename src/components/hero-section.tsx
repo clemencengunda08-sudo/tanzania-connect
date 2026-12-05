@@ -4,7 +4,6 @@ import { useRef, useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ArrowRight, Play } from "lucide-react";
 import { gsap } from "gsap";
@@ -19,7 +18,7 @@ const heroBg = PlaceHolderImages.find((p) => p.id === "mount-kilimanjaro");
 
 export function HeroSection() {
   const sectionRef = useRef<HTMLDivElement>(null);
-  const btnRef = useRef<HTMLButtonElement>(null);
+  const btnRef = useRef<HTMLAnchorElement>(null);
   const bgRef = useRef<HTMLDivElement>(null);
   const [mounted, setMounted] = useState(false);
 
@@ -46,7 +45,7 @@ export function HeroSection() {
 
     // 2. Mouse Parallax effect on the background and text wrapper
     const section = sectionRef.current;
-    if (section && !window.matchMedia("(pointer: coarse)").matches) {
+    if (section && !window.matchMedia("(pointer: coarse)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       const onMouseMove = (e: MouseEvent) => {
         const x = e.clientX / window.innerWidth - 0.5;
         const y = e.clientY / window.innerHeight - 0.5;
@@ -78,7 +77,7 @@ export function HeroSection() {
   useGSAP(() => {
     // 3. Magnetic CTA button effect
     const btn = btnRef.current;
-    if (btn && !window.matchMedia("(pointer: coarse)").matches) {
+    if (btn && !window.matchMedia("(pointer: coarse)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       const onMouseMove = (e: MouseEvent) => {
         const rect = btn.getBoundingClientRect();
         const x = (e.clientX - rect.left - rect.width / 2) / rect.width;
@@ -117,12 +116,12 @@ export function HeroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative min-h-[72vh] flex items-center justify-center overflow-hidden px-4 py-12 md:py-16 bg-kilimanjaro-950"
+      className="relative isolate min-h-[72vh] flex items-center justify-center overflow-hidden px-5 pt-32 pb-16 md:pt-36 md:pb-20 bg-kilimanjaro-950"
       style={{ perspective: 1000 }}
     >
       {/* === Background image === */}
       {heroBg && (
-        <div ref={bgRef} className="absolute inset-0 -z-10 bg-parallax">
+        <div ref={bgRef} className="absolute inset-0 z-0 bg-parallax">
           <div className="absolute inset-0 opacity-85">
             <Image
               src={heroBg.imageUrl}
@@ -183,25 +182,11 @@ export function HeroSection() {
           transition={{ duration: 0.35, ease: "easeOut" }}
           className="flex flex-col sm:flex-row items-center justify-center gap-3"
         >
-          <Link href="/guides" className="w-full sm:w-auto">
-            <Button
-              ref={btnRef}
-              size="lg"
-              className="w-full h-12 px-8 rounded-full bg-white text-kilimanjaro-900 text-sm font-semibold shadow-xl hover:bg-tanzania-50 transition-all gap-2 group"
-            >
-              Explore sectors
-              <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
-            </Button>
+          <Link href="/guides" ref={btnRef} className="group inline-flex h-12 w-full items-center justify-center gap-2 rounded-full bg-white px-8 text-sm font-semibold text-kilimanjaro-900 shadow-xl transition-all hover:bg-tanzania-50 sm:w-auto">
+            Explore sectors <ArrowRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
           </Link>
-          <Link href="/news" className="w-full sm:w-auto">
-            <Button
-              size="lg"
-              variant="outline"
-              className="w-full h-12 px-8 rounded-full border-white/25 bg-white/5 backdrop-blur-md text-white text-sm font-medium hover:bg-white/10 hover:border-white/40 transition-all gap-2"
-            >
-              <Play className="h-3 w-3 fill-white" />
-              Live news
-            </Button>
+          <Link href="/news" className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-8 text-sm font-medium text-white backdrop-blur-md transition-all hover:border-white/40 hover:bg-white/10 sm:w-auto">
+            <Play aria-hidden="true" className="h-3 w-3 fill-white" /> Latest news
           </Link>
         </motion.div>
       </div>
