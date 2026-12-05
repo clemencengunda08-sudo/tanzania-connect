@@ -26,6 +26,15 @@ const config = {
 
 const DEFAULT_TITLE = ["Tanzania Reach"];
 
+/** "mount-kilimanjaro.jpg" -> "Mount Kilimanjaro, Tanzania" for descriptive alt text. */
+function altFromSrc(src: string): string {
+  const file = src.split("/").pop()?.replace(/\.[a-z]+$/i, "").replace(/^v\d+$/, "") ?? "";
+  const words = file.replace(/[-_]+/g, " ").replace(/\s+/g, " ").trim();
+  if (!words) return "Tanzania travel destination";
+  const titled = words.replace(/\b\w/g, (c) => c.toUpperCase());
+  return `${titled}, Tanzania`;
+}
+
 function SpotlightImage({ src }: { src: string }) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
@@ -43,12 +52,14 @@ function SpotlightImage({ src }: { src: string }) {
           <svg className="w-8 h-8 text-tanzania-500/40 mb-2 animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
           </svg>
-          <span className="text-[9px] text-muted-foreground uppercase tracking-widest font-mono select-none">Tanzania Connect</span>
+          <span className="text-xs text-muted-foreground uppercase tracking-widest font-mono select-none">Tanzania Connect</span>
         </div>
       ) : (
         <img
           src={src}
-          alt="Tanzania spotlight visual"
+          alt={altFromSrc(src)}
+          loading="lazy"
+          decoding="async"
           onLoad={() => setLoading(false)}
           onError={() => {
             setLoading(false);
@@ -271,7 +282,7 @@ export function MagneticSpotlightMarquee({
       )}
     >
       {/* Top Details */}
-      <div className="absolute top-0 left-0 w-full p-6 flex justify-between z-40 text-[9px] md:text-xs font-mono tracking-widest opacity-60 pointer-events-none uppercase">
+      <div className="absolute top-0 left-0 w-full p-6 flex justify-between z-40 text-xs md:text-xs font-mono tracking-widest opacity-60 pointer-events-none uppercase">
         <div>{navEmail}</div>
         <div>{navLinks}</div>
       </div>

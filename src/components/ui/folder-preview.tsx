@@ -929,7 +929,7 @@ const NandiFolder: React.FC<{
                         <FileIcon
                             className={cn("w-5 h-5 mx-auto", fileColorMap[file.type || "default"])}
                         />
-                        <span className="text-[8px] text-gray-600 block mt-0.5 truncate max-w-[35px]">
+                        <span className="text-xs text-gray-600 block mt-0.5 truncate max-w-[35px]">
                             {file.name}
                         </span>
                     </div>

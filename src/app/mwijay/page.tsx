@@ -69,7 +69,7 @@ export default function CreditsPage() {
           <RevealOnScroll>
             <Link
               href="/"
-              className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-12 hover:gap-3 transition-all"
+              className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-12 hover:gap-3 transition-all"
             >
               <ArrowLeft className="w-3 h-3" /> Back to home
             </Link>
@@ -77,7 +77,7 @@ export default function CreditsPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
             <div className="lg:col-span-8">
               <RevealOnScroll>
-                <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-6 flex items-center gap-3">
+                <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-6 flex items-center gap-3">
                   <span className="w-10 h-px bg-tanzania-500" /> The studio
                 </p>
               </RevealOnScroll>
@@ -130,7 +130,7 @@ export default function CreditsPage() {
         {/* ============== EXPERTISE ============== */}
         <section className="relative px-6 md:px-12 lg:px-24 py-24 md:py-32 max-w-[1600px] mx-auto">
           <RevealOnScroll>
-            <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
               01 / Disciplines
             </p>
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-medium tracking-tightest text-kilimanjaro-900 dark:text-tanzania-50 max-w-4xl mb-20">
@@ -154,7 +154,7 @@ export default function CreditsPage() {
         {/* ============== TEAM ============== */}
         <section className="relative px-6 md:px-12 lg:px-24 py-24 md:py-32 max-w-[1600px] mx-auto">
           <RevealOnScroll>
-            <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
               02 / The team
             </p>
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-medium tracking-tightest text-kilimanjaro-900 dark:text-tanzania-50 max-w-4xl mb-20">
@@ -178,7 +178,7 @@ export default function CreditsPage() {
                       <h3 className="font-display text-2xl md:text-3xl font-medium tracking-tight text-kilimanjaro-900 dark:text-tanzania-50">
                         David Erick Mwijage
                       </h3>
-                      <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-500 mt-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-500 mt-1">
                         Mwijay Davie · Lead Architect
                       </p>
                     </div>
@@ -227,7 +227,7 @@ export default function CreditsPage() {
                       <h3 className="font-display text-2xl md:text-3xl font-medium tracking-tight text-kilimanjaro-900 dark:text-tanzania-50">
                         Clemence William Ng'unda
                       </h3>
-                      <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-500 mt-1">
+                      <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-500 mt-1">
                         Systems Engineer
                       </p>
                     </div>
@@ -237,7 +237,7 @@ export default function CreditsPage() {
                     frameworks for Tanzania's future.&rdquo;
                   </p>
                   <div className="pt-4 border-t border-kilimanjaro-900/10 dark:border-tanzania-50/10">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-kilimanjaro-500 dark:text-tanzania-300">
+                    <p className="font-mono text-xs uppercase tracking-[0.3em] text-kilimanjaro-500 dark:text-tanzania-300">
                       Cloud · Systems · Scale
                     </p>
                   </div>
@@ -250,7 +250,7 @@ export default function CreditsPage() {
         {/* ============== PROJECTS ============== */}
         <section className="relative px-6 md:px-12 lg:px-24 py-24 md:py-32 max-w-[1600px] mx-auto">
           <RevealOnScroll>
-            <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
               03 / Adjacent work
             </p>
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-medium tracking-tightest text-kilimanjaro-900 dark:text-tanzania-50 max-w-4xl mb-20">
@@ -267,7 +267,7 @@ export default function CreditsPage() {
                 >
                   <div className="flex flex-col h-full min-h-[240px]">
                     <div className="flex justify-between items-start mb-6">
-                      <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-500">
+                      <span className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-500">
                         0{i + 1} · {p.tag}
                       </span>
                       <ArrowUpRight className="w-5 h-5 text-kilimanjaro-400 dark:text-tanzania-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-tanzania-500" />
@@ -275,7 +275,7 @@ export default function CreditsPage() {
                     <h3 className="font-display text-2xl md:text-3xl font-medium tracking-tight text-kilimanjaro-900 dark:text-tanzania-50 mb-2">
                       {p.name}
                     </h3>
-                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-kilimanjaro-500 dark:text-tanzania-300 mb-4">
+                    <p className="font-mono text-xs uppercase tracking-[0.2em] text-kilimanjaro-500 dark:text-tanzania-300 mb-4">
                       {p.role}
                     </p>
                     <p className="text-sm text-kilimanjaro-600 dark:text-tanzania-200 leading-relaxed flex-1">
@@ -324,7 +324,7 @@ export default function CreditsPage() {
 
         {/* ============== FOOTER LINE ============== */}
         <section className="px-6 md:px-12 lg:px-24 py-16 max-w-[1600px] mx-auto text-center">
-          <p className="font-mono text-[10px] uppercase tracking-[0.5em] text-kilimanjaro-400 dark:text-tanzania-400">
+          <p className="font-mono text-xs uppercase tracking-[0.5em] text-kilimanjaro-400 dark:text-tanzania-400">
             Technology · Unity · Progress · Tanzania Reach 2026
           </p>
         </section>

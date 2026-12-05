@@ -91,7 +91,7 @@ export function AppSidebar() {
             <span className="font-headline text-lg font-black tracking-tighter leading-none text-foreground uppercase">
               TANZANIA REACH
             </span>
-            <span className="text-[10px] font-black uppercase tracking-[0.2em] text-primary mt-1 opacity-70">
+            <span className="text-xs font-black uppercase tracking-[0.2em] text-primary mt-1 opacity-70">
               Expert Portal 2026
             </span>
           </div>
@@ -108,7 +108,7 @@ export function AppSidebar() {
         </SidebarGroup>
 
         <SidebarGroup>
-          <SidebarGroupLabel className="text-[10px] uppercase font-black tracking-[0.15em] px-4 py-2 opacity-60">Legal & Status</SidebarGroupLabel>
+          <SidebarGroupLabel className="text-xs uppercase font-black tracking-[0.15em] px-4 py-2 opacity-60">Legal & Status</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {navigation.legal.map((item) => <NavItem key={item.title} item={item} />)}
@@ -117,7 +117,7 @@ export function AppSidebar() {
         </SidebarGroup>
 
         <SidebarGroup>
-          <SidebarGroupLabel className="text-[10px] uppercase font-black tracking-[0.15em] px-4 py-2 opacity-60 group-data-[collapsible=icon]:hidden">Economy</SidebarGroupLabel>
+          <SidebarGroupLabel className="text-xs uppercase font-black tracking-[0.15em] px-4 py-2 opacity-60 group-data-[collapsible=icon]:hidden">Economy</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {navigation.economic.map((item) => <NavItem key={item.title} item={item} />)}
@@ -126,7 +126,7 @@ export function AppSidebar() {
         </SidebarGroup>
 
         <SidebarGroup>
-          <SidebarGroupLabel className="text-[10px] uppercase font-black tracking-[0.15em] px-4 py-2 opacity-60 group-data-[collapsible=icon]:hidden">Logistics</SidebarGroupLabel>
+          <SidebarGroupLabel className="text-xs uppercase font-black tracking-[0.15em] px-4 py-2 opacity-60 group-data-[collapsible=icon]:hidden">Logistics</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {navigation.logistics.map((item) => <NavItem key={item.title} item={item} />)}
@@ -142,12 +142,12 @@ export function AppSidebar() {
               <Activity className="h-4 w-4" />
             </div>
             <div>
-              <p className="text-[10px] font-black uppercase tracking-widest text-primary leading-none">System</p>
+              <p className="text-xs font-black uppercase tracking-widest text-primary leading-none">System</p>
               <p className="text-xs font-bold text-emerald-500 mt-1 uppercase tracking-tighter">Operational</p>
             </div>
           </div>
           <Link href="/p-access/login">
-            <Button variant="ghost" className="w-full justify-start text-[10px] uppercase tracking-widest font-black text-muted-foreground hover:text-primary p-0 h-auto">
+            <Button variant="ghost" className="w-full justify-start text-xs uppercase tracking-widest font-black text-muted-foreground hover:text-primary p-0 h-auto">
               <Settings className="w-3 h-3 mr-2" /> Admin Portal
             </Button>
           </Link>

@@ -115,10 +115,10 @@ export function SponsorAdCard({ ad }: { ad: SponsorAd }) {
       <div className="space-y-4">
         {/* Brand and Category badge */}
         <div className="flex items-center justify-between">
-          <Badge className={`uppercase text-[9px] font-black tracking-widest ${ad.accentColor} border`}>
+          <Badge className={`uppercase text-xs font-black tracking-widest ${ad.accentColor} border`}>
             {ad.category}
           </Badge>
-          <div className="text-[9px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest flex items-center gap-1.5 opacity-90">
+          <div className="text-xs font-black text-slate-400 dark:text-slate-500 uppercase tracking-widest flex items-center gap-1.5 opacity-90">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
             Verified Board
           </div>
@@ -133,7 +133,7 @@ export function SponsorAdCard({ ad }: { ad: SponsorAd }) {
             <h3 className="text-base md:text-lg font-headline font-black uppercase tracking-tight leading-none text-slate-900 dark:text-white">
               {ad.brand}
             </h3>
-            <p className="text-[10px] text-slate-500 dark:text-slate-400 font-semibold mt-1.5 italic">
+            <p className="text-xs text-slate-500 dark:text-slate-400 font-semibold mt-1.5 italic">
               "{ad.tagline}"
             </p>
           </div>
@@ -145,7 +145,7 @@ export function SponsorAdCard({ ad }: { ad: SponsorAd }) {
             {/* Fallback layout shown in case image is broken/loading fails */}
             <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-4 bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-900 dark:to-slate-950 text-slate-500 dark:text-slate-400 select-none">
               <div className="opacity-10 absolute inset-0 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] dark:bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:16px_16px]" />
-              <span className="text-[8px] uppercase tracking-[0.25em] font-black text-primary opacity-80 z-10">Tanzania Partner Brand</span>
+              <span className="text-xs uppercase tracking-[0.25em] font-black text-primary opacity-80 z-10">Tanzania Partner Brand</span>
               <span className="text-xs font-black text-slate-800 dark:text-slate-100 mt-2 leading-none max-w-[90%] line-clamp-1 uppercase tracking-tight z-10">{ad.brand}</span>
             </div>
             
@@ -173,12 +173,12 @@ export function SponsorAdCard({ ad }: { ad: SponsorAd }) {
         {/* Highlights (sliced dynamically if an ad picture is loaded to conserve card space) */}
         {ad.highlights && ad.highlights.length > 0 && (
           <div className="space-y-2">
-            <div className="text-[9px] font-black text-slate-400 dark:text-slate-500 uppercase tracking-[0.2em]">Compliance Highlights</div>
+            <div className="text-xs font-black text-slate-400 dark:text-slate-500 uppercase tracking-[0.2em]">Compliance Highlights</div>
             <div className="space-y-1.5">
               {(hasImage ? ad.highlights.slice(0, 2) : ad.highlights).map((highlight, idx) => (
                 <div key={idx} className="flex items-center gap-2">
                   <div className="h-1.5 w-1.5 rounded-full bg-primary/60 shrink-0 animate-pulse" />
-                  <span className="text-[11px] font-bold text-slate-700 dark:text-slate-200 tracking-wide">{highlight}</span>
+                  <span className="text-[13px] font-bold text-slate-700 dark:text-slate-200 tracking-wide">{highlight}</span>
                 </div>
               ))}
             </div>

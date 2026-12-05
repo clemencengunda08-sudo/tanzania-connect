@@ -57,3 +57,16 @@ truesgrpic.jpg
 *.mp4
 *.pdf
 assets/**
+
+# Brand/social preview images MUST be committed — Google/Facebook/WhatsApp
+# fetch /og-image.png and the PWA icons directly. Without these exceptions
+# the global *.png rule above silently dropped them (404 on Google).
+!public/og-image.png
+!public/og-icon.png
+!public/favicon-16x16.png
+!public/favicon-32x32.png
+!public/favicon-48x48.png
+!public/apple-touch-icon.png
+!public/android-chrome-192x192.png
+!public/android-chrome-512x512.png
+!public/mstile-150x150.png

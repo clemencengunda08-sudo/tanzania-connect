@@ -1,6 +1,8 @@
 // Schema.org JSON-LD definitions for Tanzania Reach
 // Optimized for 2026 AI Overviews
 
+import { getSectorImage, HOME_HERO_IMAGE, sectorImages } from "@/lib/sector-images";
+
 const BASE_URL = "https://www.tanzaniareach.com";
 const LOGO_URL = `${BASE_URL}/android-chrome-512x512.png`;
 const OG_IMAGE = `${BASE_URL}/og-image.png`;
@@ -51,10 +53,13 @@ export const homePageSchema = {
   url: BASE_URL,
   name: "Tanzania Reach | Expert Portal for Investors & Professionals",
   description: "One-stop digital gateway for experts and investors navigating life and business in Tanzania.",
-  image: OG_IMAGE,
+  // The Kilimanjaro hero is the image actually rendered at the top of the
+  // homepage — Google Discover/Images prefer that over a generic social card.
+  image: [HOME_HERO_IMAGE.url, OG_IMAGE],
   primaryImageOfPage: {
     "@type": "ImageObject",
-    url: OG_IMAGE,
+    url: HOME_HERO_IMAGE.url,
+    caption: HOME_HERO_IMAGE.alt,
   },
   isPartOf: { "@id": `${BASE_URL}/#website` },
   about: { "@id": `${BASE_URL}/#organization` },
@@ -75,7 +80,11 @@ export function sectorArticleSchema({
   image?: string;
 }) {
   const url = `${BASE_URL}/${slug}`;
-  const featuredImage = image || OG_IMAGE;
+  // Default to the sector's real hero photo (the one rendered on the page),
+  // not the generic social card — this is what Google shows as the thumbnail.
+  const sectorImage = sectorImages[slug];
+  const featuredImage = image || sectorImage?.url || getSectorImage(slug).url;
+  const featuredCaption = sectorImage?.alt;
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -92,6 +101,7 @@ export function sectorArticleSchema({
     primaryImageOfPage: {
       "@type": "ImageObject",
       url: featuredImage,
+      ...(featuredCaption ? { caption: featuredCaption } : {}),
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
   };

@@ -78,7 +78,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
             </div>
 
             <div className="px-4 py-6">
-              <h3 className="px-4 mb-4 text-[10px] font-black text-muted-foreground uppercase tracking-[0.2em]">Expert Manuals</h3>
+              <h3 className="px-4 mb-4 text-xs font-black text-muted-foreground uppercase tracking-[0.2em]">Expert Manuals</h3>
               <nav className="grid grid-cols-1 gap-1">
                 {MENU_LINKS.map((link) => {
                   const isActive = pathname === link.href;
@@ -98,14 +98,14 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
 
             <div className="px-6 py-6 border-t border-border space-y-4">
               <div className="space-y-2">
-                 <p className="text-[10px] font-black uppercase text-slate-500 tracking-widest px-1">Expert Support</p>
+                 <p className="text-xs font-black uppercase text-slate-500 tracking-widest px-1">Expert Support</p>
                  <a href="tel:+255792867427" className="w-full flex items-center gap-4 p-4 rounded-2xl bg-muted/50 border border-border/50 hover:bg-muted transition-colors">
                     <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-xl">
                        📞
                     </div>
                     <div>
                        <p className="text-xs font-bold text-foreground">0792 867 427</p>
-                       <p className="text-[10px] text-muted-foreground">Direct Hotline</p>
+                       <p className="text-xs text-muted-foreground">Direct Hotline</p>
                     </div>
                  </a>
               </div>
@@ -115,7 +115,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
               </Link>
             </div>
 
-            <div className="px-6 py-8 text-center text-[9px] text-muted-foreground font-black uppercase tracking-[0.3em] border-t">
+            <div className="px-6 py-8 text-center text-xs text-muted-foreground font-black uppercase tracking-[0.3em] border-t">
               © 2026 Tanzania Reach 🇹🇿
             </div>
           </motion.aside>

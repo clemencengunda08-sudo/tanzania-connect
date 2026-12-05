@@ -60,6 +60,11 @@ const nextConfig: NextConfig = {
         source: "/(_next/static|favicon|android|apple)(.*)",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
+      {
+        // Social/search preview image: cacheable, but allow a refresh if the design changes
+        source: "/og-image.png",
+        headers: [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }],
+      },
     ];
   },
   images: {
@@ -103,6 +108,7 @@ const nextConfig: NextConfig = {
     "http://100.78.64.96:9002",
     "http://localhost:3000",
     "http://127.0.0.1:3000",
+    "*.e2b.app",
   ],
 };
 

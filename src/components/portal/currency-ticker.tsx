@@ -109,11 +109,11 @@ export function CurrencyTicker() {
           separator="·"
           speed={60}
           pauseOnHover
-          className="text-[11px] font-mono font-semibold uppercase tracking-wider py-2.5 text-tanzania-100"
+          className="text-[13px] font-mono font-semibold uppercase tracking-wider py-2.5 text-tanzania-100"
         />
         <div className="absolute right-12 top-1/2 -translate-y-1/2 hidden sm:flex items-center gap-2 bg-tanzania-500/15 backdrop-blur-md px-3 py-1 rounded-full border border-tanzania-500/40 z-10">
           <RefreshCw className="h-2.5 w-2.5 text-tanzania-400 animate-[spin_8s_linear_infinite]" />
-          <span className="text-[9px] font-black uppercase tracking-widest text-tanzania-300">
+          <span className="text-xs font-black uppercase tracking-widest text-tanzania-300">
             LIVE · {lastUpdate || '—'}
           </span>
         </div>

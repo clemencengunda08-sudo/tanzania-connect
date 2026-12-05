@@ -68,7 +68,7 @@ export function FloatingActionButton() {
                     transition={{ delay: index * 0.05 }}
                     className="flex items-center gap-3"
                   >
-                    <span className="bg-card px-3 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest shadow-xl border border-border/50">
+                    <span className="bg-card px-3 py-1.5 rounded-full text-xs font-black uppercase tracking-widest shadow-xl border border-border/50">
                       {action.label}
                     </span>
                     {action.href ? (

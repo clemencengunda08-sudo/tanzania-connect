@@ -80,7 +80,7 @@ export function MarqueeStrip({
     >
       {caption && (
         <div className="mx-auto max-w-[1600px] px-6 md:px-12 mb-3">
-          <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 flex items-center gap-3">
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 flex items-center gap-3">
             <span className="inline-block h-1.5 w-1.5 rounded-full bg-tanzania-500 animate-pulse" />
             {caption}
           </p>

@@ -44,11 +44,11 @@ export function AssistantResponseCard({ result, query, onFollowUp }: AssistantRe
               <Sparkles className="w-4 h-4 text-white" />
             </div>
             <div>
-              <p className="text-[10px] font-black uppercase tracking-widest text-slate-500">Local Assistant Response</p>
+              <p className="text-xs font-black uppercase tracking-widest text-slate-500">Local Assistant Response</p>
               <p className="text-xs text-slate-300 font-bold line-clamp-1 italic">"{query}"</p>
             </div>
           </div>
-          <Badge className={`h-7 rounded-full px-3 text-[10px] uppercase tracking-widest ${confidenceStyles[result.confidence]} border`}>
+          <Badge className={`h-7 rounded-full px-3 text-xs uppercase tracking-widest ${confidenceStyles[result.confidence]} border`}>
             {result.confidence === 'high' ? <ShieldCheck className="w-3 h-3 mr-1.5" /> : <AlertTriangle className="w-3 h-3 mr-1.5" />}
             {result.confidence} Confidence
           </Badge>
@@ -88,13 +88,13 @@ export function AssistantResponseCard({ result, query, onFollowUp }: AssistantRe
           <div className="pt-6 border-t border-white/5 flex flex-col md:flex-row md:items-center justify-between gap-6">
             {result.relatedSectors.length > 0 && (
               <div className="flex flex-wrap items-center gap-3">
-                <span className="text-[10px] uppercase font-black tracking-widest text-slate-500 flex items-center gap-2">
+                <span className="text-xs uppercase font-black tracking-widest text-slate-500 flex items-center gap-2">
                   <Landmark className="w-3 h-3" /> Related Guides:
                 </span>
                 <div className="flex flex-wrap gap-2">
                   {result.relatedSectors.map(s => (
                     <Link key={s} href={`/${s.toLowerCase().replace(/ & /g, '-').replace(/ /g, '-')}`}>
-                      <Badge variant="secondary" className="bg-primary/20 text-primary border-primary/20 px-3 py-1 text-[10px] uppercase font-bold hover:bg-primary hover:text-white transition-colors cursor-pointer">
+                      <Badge variant="secondary" className="bg-primary/20 text-primary border-primary/20 px-3 py-1 text-xs uppercase font-bold hover:bg-primary hover:text-white transition-colors cursor-pointer">
                         {s}
                       </Badge>
                     </Link>
@@ -111,7 +111,7 @@ export function AssistantResponseCard({ result, query, onFollowUp }: AssistantRe
         {/* Follow-ups */}
         {result.followUpQuestions && result.followUpQuestions.length > 0 && (
           <div className="bg-white/[0.03] p-8 border-t border-white/5 space-y-4">
-            <p className="text-[10px] uppercase font-black tracking-widest text-slate-500">Explore Further</p>
+            <p className="text-xs uppercase font-black tracking-widest text-slate-500">Explore Further</p>
             <div className="flex flex-wrap gap-2">
               {result.followUpQuestions.map((q, idx) => (
                 <button 

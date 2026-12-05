@@ -36,11 +36,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "https://www.tanzaniareach.com/og-image.png",
-        width: 1200,
-        height: 630,
+        url: "https://res.cloudinary.com/dwykuhmp5/image/upload/v1784201969/tanzania_connect/static/agriculture-tanzania.jpg",
         alt: meta.ogTitle,
-        type: "image/png",
+        type: "image/jpeg",
       },
     ],
   },
@@ -49,7 +47,7 @@ export const metadata: Metadata = {
     site: "@tanzaniareach",
     title: meta.ogTitle,
     description: meta.ogDescription,
-    images: ["https://www.tanzaniareach.com/og-image.png"],
+    images: ["https://res.cloudinary.com/dwykuhmp5/image/upload/v1784201969/tanzania_connect/static/agriculture-tanzania.jpg"],
   },
   robots: {
     index: true,

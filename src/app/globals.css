@@ -99,15 +99,23 @@
   }
 
   html {
+    /* Readability floor: never let rem-based text shrink below 16px base.
+       (Arbitrary text-[8px]–[11px] labels were bumped to 12–13px in markup.) */
+    font-size: 16px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
     scroll-behavior: smooth;
     -webkit-overflow-scrolling: touch;
+    /* Prevent iOS Safari auto text-size inflation on rotation */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
 
   body {
     @apply bg-background text-foreground transition-colors duration-300;
+    font-size: 1rem; /* 16px */
+    line-height: 1.65;
     font-family: var(--font-inter), sans-serif;
     font-feature-settings: 'ss01', 'cv01', 'cv11';
     -webkit-tap-highlight-color: transparent;
@@ -300,23 +308,23 @@ button, [role="button"], .touch-target { min-height: 44px; min-width: 44px; }
 
   /* === Tags / Pills === */
   .tag {
-    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tanzania-100/60 dark:bg-tanzania-800/60 text-tanzania-700 dark:text-tanzania-200 text-xs font-mono uppercase tracking-widest;
+    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tanzania-100/60 dark:bg-tanzania-800/60 text-tanzania-700 dark:text-tanzania-200 text-sm font-mono uppercase tracking-widest;
   }
 
   .tag-tanzania {
-    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tanzania-500/15 text-tanzania-700 dark:text-tanzania-300 text-xs font-mono uppercase tracking-widest;
+    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tanzania-500/15 text-tanzania-700 dark:text-tanzania-300 text-sm font-mono uppercase tracking-widest;
   }
 
   .tag-zanzibar {
-    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zanzibar-500/15 text-zanzibar-700 dark:text-zanzibar-300 text-xs font-mono uppercase tracking-widest;
+    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zanzibar-500/15 text-zanzibar-700 dark:text-zanzibar-300 text-sm font-mono uppercase tracking-widest;
   }
 
   .tag-tanzania-secondary {
-    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tanzania-500/15 text-tanzania-700 dark:text-tanzania-300 text-xs font-mono uppercase tracking-widest;
+    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tanzania-500/15 text-tanzania-700 dark:text-tanzania-300 text-sm font-mono uppercase tracking-widest;
   }
 
   .number-tab {
-    @apply font-mono text-xs uppercase tracking-widest text-tanzania-500 dark:text-tanzania-300;
+    @apply font-mono text-sm uppercase tracking-widest text-tanzania-500 dark:text-tanzania-300;
   }
 
   /* === Spotlight / Mesh Backgrounds — BLUE DOMINANT === */

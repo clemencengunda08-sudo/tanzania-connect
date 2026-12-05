@@ -40,7 +40,7 @@ export default function AdminUsersPage() {
                     </div>
                     <div>
                       <p className="text-sm font-bold text-white">{user.email}</p>
-                      <p className="text-[10px] text-slate-500 uppercase font-black tracking-tighter mt-1">{user.role}</p>
+                      <p className="text-xs text-slate-500 uppercase font-black tracking-tighter mt-1">{user.role}</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-6">

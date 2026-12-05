@@ -36,7 +36,7 @@ export function DisclaimerBar() {
             <h4 className="font-headline font-bold text-sm text-amber-900 dark:text-amber-100 uppercase tracking-tight">
               Independent Educational Resource
             </h4>
-            <div className="text-[11px] text-amber-800/90 dark:text-amber-200/80 leading-relaxed space-y-2 font-medium">
+            <div className="text-[13px] text-amber-800/90 dark:text-amber-200/80 leading-relaxed space-y-2 font-medium">
               <p>
                 Tanzania Reach is a private, independent portal in development. We are <strong>NOT</strong>:
               </p>

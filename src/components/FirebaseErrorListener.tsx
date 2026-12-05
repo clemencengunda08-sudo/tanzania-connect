@@ -57,8 +57,8 @@ export function FirebaseErrorListener() {
 
           <div className="bg-black/20 rounded-2xl p-5 border border-white/5 space-y-3 text-xs">
             <div className="flex items-center justify-between">
-              <span className="text-[10px] font-black uppercase text-slate-500 tracking-widest">Details</span>
-              <button onClick={copyContext} className="flex items-center gap-2 text-[10px] font-bold text-primary hover:underline">
+              <span className="text-xs font-black uppercase text-slate-500 tracking-widest">Details</span>
+              <button onClick={copyContext} className="flex items-center gap-2 text-xs font-bold text-primary hover:underline">
                 <Copy className="w-3 h-3" /> Copy Context
               </button>
             </div>

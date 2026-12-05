@@ -81,10 +81,10 @@ export function SEOChecklist() {
               <span className="text-sm mt-0.5">{config.icon}</span>
               <div className="flex-1 min-w-0">
                 <p className={`text-xs font-bold ${config.color} uppercase tracking-widest`}>{item.label}</p>
-                <p className="text-[10px] text-slate-400 mt-0.5 leading-relaxed">{item.description}</p>
+                <p className="text-xs text-slate-400 mt-0.5 leading-relaxed">{item.description}</p>
               </div>
               {item.link && (
-                <a href={item.link} target="_blank" rel="noopener noreferrer" className="text-[10px] font-black text-primary hover:underline shrink-0">OPEN</a>
+                <a href={item.link} target="_blank" rel="noopener noreferrer" className="text-xs font-black text-primary hover:underline shrink-0">OPEN</a>
               )}
             </div>
           );

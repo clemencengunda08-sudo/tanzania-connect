@@ -147,7 +147,7 @@ export function HeroSection() {
           transition={{ duration: 0.6 }}
           className="mx-auto w-fit mb-5"
         >
-          <Badge className="px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.2em] bg-white/10 text-white/90 border-white/20 backdrop-blur-md">
+          <Badge className="px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] bg-white/10 text-white/90 border-white/20 backdrop-blur-md">
             <span className="w-1.5 h-1.5 rounded-full bg-tanzania-400 animate-pulse mr-2 inline-block" />
             Live in Tanzania · 2026 Edition
           </Badge>

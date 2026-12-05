@@ -62,7 +62,7 @@ export default function ContactPage() {
             </Link>
 
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-tanzania-500/10 text-tanzania-600 dark:text-tanzania-300 text-[10px] font-black uppercase tracking-[0.2em] border border-tanzania-500/20 mb-4 sm:mb-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-tanzania-500/10 text-tanzania-600 dark:text-tanzania-300 text-xs font-black uppercase tracking-[0.2em] border border-tanzania-500/20 mb-4 sm:mb-6">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                 Direct Desk · United Republic of Tanzania
               </div>
@@ -99,7 +99,7 @@ export default function ContactPage() {
 
                 <div className="space-y-3 pt-2 border-t border-kilimanjaro-900/5 dark:border-white/5">
                   <div>
-                    <span className="text-[10px] font-black uppercase tracking-widest text-kilimanjaro-400">Primary Phone Line</span>
+                    <span className="text-xs font-black uppercase tracking-widest text-kilimanjaro-400">Primary Phone Line</span>
                     <a
                       href="tel:+255792867427"
                       className="text-xl sm:text-2xl font-black text-tanzania-600 dark:text-tanzania-400 hover:underline block mt-0.5 tracking-tight"
@@ -141,7 +141,7 @@ export default function ContactPage() {
 
                 <div className="space-y-3 pt-2 border-t border-kilimanjaro-900/5 dark:border-white/5">
                   <div>
-                    <span className="text-[10px] font-black uppercase tracking-widest text-kilimanjaro-400">Inquiry & Editorial Email</span>
+                    <span className="text-xs font-black uppercase tracking-widest text-kilimanjaro-400">Inquiry & Editorial Email</span>
                     <a
                       href="mailto:info@tanzaniareach.com"
                       className="text-lg sm:text-xl font-black text-zanzibar-600 dark:text-zanzibar-400 hover:underline block mt-0.5"
@@ -179,7 +179,7 @@ export default function ContactPage() {
 
                 <div className="mt-6 pt-5 border-t border-white/10 flex items-start gap-3">
                   <MapPin className="w-4 h-4 text-tanzania-400 shrink-0 mt-0.5" />
-                  <p className="text-[11px] text-white/70 leading-relaxed">
+                  <p className="text-[13px] text-white/70 leading-relaxed">
                     Dar es Salaam Commercial Liaison · Arusha Northern Safari Desk · Dodoma Administrative Hub
                   </p>
                 </div>

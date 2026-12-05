@@ -104,7 +104,7 @@ function CityCard({ snapshot }: { snapshot: WeatherSnapshot }) {
           {/* Header: city name + pin */}
           <div className="flex items-start justify-between gap-2">
             <div className="min-w-0">
-              <p className="truncate text-[11px] font-medium uppercase tracking-wider text-amber-300/80">
+              <p className="truncate text-[13px] font-medium uppercase tracking-wider text-amber-300/80">
                 Tanzania
               </p>
               <h3 className="truncate text-base font-semibold text-white sm:text-lg">
@@ -236,7 +236,7 @@ export default function WeatherWidget({
           </h2>
         </div>
         {!isLoading && data[0] ? (
-          <p className="hidden text-right text-[11px] text-white/40 sm:block">
+          <p className="hidden text-right text-[13px] text-white/40 sm:block">
             {data.length} cities · updated{" "}
             {new Date(data[0].time).toLocaleTimeString([], {
               hour: "2-digit",
