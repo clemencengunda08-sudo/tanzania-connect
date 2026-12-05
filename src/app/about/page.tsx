@@ -78,7 +78,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
             <div className="lg:col-span-8">
               <RevealOnScroll>
-                <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-6 flex items-center gap-3">
+                <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-6 flex items-center gap-3">
                   <span className="w-10 h-px bg-tanzania-500" /> About the portal
                 </p>
               </RevealOnScroll>
@@ -131,7 +131,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             <div className="lg:col-span-5">
               <RevealOnScroll>
-                <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
+                <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
                   01 / Position
                 </p>
                 <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-medium tracking-tightest text-kilimanjaro-900 dark:text-tanzania-50 leading-[1.05]">
@@ -189,7 +189,7 @@ export default function AboutPage() {
         {/* ============== PRINCIPLES ============== */}
         <section className="relative px-6 md:px-12 lg:px-24 py-24 md:py-32 max-w-[1600px] mx-auto">
           <RevealOnScroll>
-            <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-4">
               02 / Doctrine
             </p>
             <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-medium tracking-tightest text-kilimanjaro-900 dark:text-tanzania-50 max-w-4xl mb-20">
@@ -224,7 +224,7 @@ export default function AboutPage() {
               <RevealOnScroll>
                 <div className="flex items-center gap-3 text-emerald-600 dark:text-emerald-400 mb-4">
                   <CheckCircle2 className="w-6 h-6" />
-                  <p className="font-mono text-[10px] uppercase tracking-[0.3em]">03 / Verification</p>
+                  <p className="font-mono text-xs uppercase tracking-[0.3em]">03 / Verification</p>
                 </div>
                 <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-medium tracking-tightest text-kilimanjaro-900 dark:text-tanzania-50">
                   Always verify.
@@ -250,7 +250,7 @@ export default function AboutPage() {
                   className="group block rounded-premium-sm bg-card border border-kilimanjaro-900/10 dark:border-tanzania-50/10 p-6 hover:border-tanzania-500/40 transition-all card-lift"
                 >
                   <div className="flex items-start justify-between mb-3">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-tanzania-500">
+                    <p className="font-mono text-xs uppercase tracking-[0.2em] text-tanzania-500">
                       0{i + 1} / {OFFICIAL_SOURCES.length}
                     </p>
                     <ArrowUpRight className="w-4 h-4 text-kilimanjaro-400 dark:text-tanzania-400 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-tanzania-500" />
@@ -269,7 +269,7 @@ export default function AboutPage() {
         <section className="relative px-6 md:px-12 lg:px-24 py-32 max-w-[1600px] mx-auto">
           <RevealOnScroll>
             <div className="text-center max-w-3xl mx-auto">
-              <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-6">
+              <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-6">
                 04 / Connect
               </p>
               <BlurText

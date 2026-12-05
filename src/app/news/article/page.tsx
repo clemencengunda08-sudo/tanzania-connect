@@ -133,14 +133,14 @@ export default async function ArticlePage({
         </Link>
 
         <div className="flex flex-wrap items-center gap-2 mb-6">
-          <span className={`px-2.5 py-1 rounded-full text-[10px] font-black uppercase tracking-wider border ${catMeta.badge}`}>
+          <span className={`px-2.5 py-1 rounded-full text-xs font-black uppercase tracking-wider border ${catMeta.badge}`}>
             {catMeta.label}
           </span>
-          <span className={`px-2.5 py-1 rounded-full text-[10px] font-black uppercase tracking-wider border ${sourceColor(source)}`}>
+          <span className={`px-2.5 py-1 rounded-full text-xs font-black uppercase tracking-wider border ${sourceColor(source)}`}>
             {source}
           </span>
           {ago && (
-            <span className="flex items-center gap-1 text-[11px] text-kilimanjaro-400 dark:text-tanzania-500">
+            <span className="flex items-center gap-1 text-[13px] text-kilimanjaro-400 dark:text-tanzania-500">
               <Clock className="w-3 h-3" />
               {ago}
             </span>

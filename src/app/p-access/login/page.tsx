@@ -75,12 +75,12 @@ export default function AdminLoginPage() {
               {isFirebaseReady ? (
                 <>
                   <CheckCircle2 className="w-3 h-3 text-emerald-500" />
-                  <span className="text-[10px] font-black text-emerald-500 uppercase tracking-widest">SYSTEM READY</span>
+                  <span className="text-xs font-black text-emerald-500 uppercase tracking-widest">SYSTEM READY</span>
                 </>
               ) : (
                 <>
                   <div className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
-                  <span className="text-[10px] font-black text-amber-500 uppercase tracking-widest">CONNECTING...</span>
+                  <span className="text-xs font-black text-amber-500 uppercase tracking-widest">CONNECTING...</span>
                 </>
               )}
             </div>
@@ -97,7 +97,7 @@ export default function AdminLoginPage() {
 
           <form onSubmit={handleLogin} className="space-y-4">
             <div className="space-y-1">
-              <label className="text-[10px] font-bold uppercase tracking-widest text-slate-500 ml-1">Admin ID</label>
+              <label className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">Admin ID</label>
               <Input
                 type="email"
                 placeholder="admin@tanzaniareach.com"
@@ -110,7 +110,7 @@ export default function AdminLoginPage() {
             </div>
 
             <div className="space-y-1">
-              <label className="text-[10px] font-bold uppercase tracking-widest text-slate-500 ml-1">Passphrase</label>
+              <label className="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">Passphrase</label>
               <div className="relative">
                 <Input
                   type={showPass ? 'text' : 'password'}

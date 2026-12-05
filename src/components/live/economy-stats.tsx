@@ -128,7 +128,7 @@ export function EconomyStats({
         {/* Section header — small caps eyebrow + stat line */}
         <div className="mb-6 flex items-baseline justify-between gap-4">
           <p
-            className="text-[10px] font-semibold uppercase tracking-[0.18em]"
+            className="text-xs font-semibold uppercase tracking-[0.18em]"
             style={{ color: accentColor }}
           >
             Tanzania · Live Indicators
@@ -230,7 +230,7 @@ function StatCard({
               {icon}
             </span>
             <p
-              className="text-[11px] font-semibold uppercase tracking-[0.14em]"
+              className="text-[13px] font-semibold uppercase tracking-[0.14em]"
               style={{ color: labelColor }}
             >
               {label}

@@ -49,7 +49,7 @@ export function WikiFactCard({
             aria-hidden
           />
           <p
-            className="text-[10px] font-semibold uppercase tracking-[0.18em]"
+            className="text-xs font-semibold uppercase tracking-[0.18em]"
             style={{ color: accentColor }}
           >
             Tanzania · Did You Know
@@ -140,7 +140,7 @@ function FactCard({
           {/* Floating "Read on Wikipedia" badge that fades in on hover */}
           <div className="pointer-events-none absolute inset-x-3 bottom-3 flex justify-end opacity-0 transition-opacity duration-300 group-hover:opacity-100">
             <span
-              className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-kilimanjaro-950 shadow"
+              className="inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-kilimanjaro-950 shadow"
               style={{ backgroundColor: accentColor }}
             >
               Read on Wikipedia

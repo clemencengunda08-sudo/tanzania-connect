@@ -93,7 +93,7 @@ export function ContactForm() {
 
           {showFallback && (
             <div className="space-y-2 pt-1">
-              <p className="font-bold uppercase tracking-wider text-[10px] text-kilimanjaro-600 dark:text-tanzania-300">
+              <p className="font-bold uppercase tracking-wider text-xs text-kilimanjaro-600 dark:text-tanzania-300">
                 Send directly via:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -101,13 +101,13 @@ export function ContactForm() {
                   href={gmailUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-white dark:bg-kilimanjaro-800 border border-kilimanjaro-200 dark:border-kilimanjaro-600 text-[11px] font-bold text-kilimanjaro-800 dark:text-white hover:border-tanzania-500 transition-colors"
+                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-white dark:bg-kilimanjaro-800 border border-kilimanjaro-200 dark:border-kilimanjaro-600 text-[13px] font-bold text-kilimanjaro-800 dark:text-white hover:border-tanzania-500 transition-colors"
                 >
                   <Mail className="w-3.5 h-3.5 text-red-500" /> Gmail
                 </a>
                 <a
                   href={mailtoUrl}
-                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-white dark:bg-kilimanjaro-800 border border-kilimanjaro-200 dark:border-kilimanjaro-600 text-[11px] font-bold text-kilimanjaro-800 dark:text-white hover:border-tanzania-500 transition-colors"
+                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-white dark:bg-kilimanjaro-800 border border-kilimanjaro-200 dark:border-kilimanjaro-600 text-[13px] font-bold text-kilimanjaro-800 dark:text-white hover:border-tanzania-500 transition-colors"
                 >
                   <Send className="w-3.5 h-3.5 text-tanzania-500" /> Email App
                 </a>
@@ -115,7 +115,7 @@ export function ContactForm() {
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-white dark:bg-kilimanjaro-800 border border-kilimanjaro-200 dark:border-kilimanjaro-600 text-[11px] font-bold text-kilimanjaro-800 dark:text-white hover:border-emerald-500 transition-colors"
+                  className="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-lg bg-white dark:bg-kilimanjaro-800 border border-kilimanjaro-200 dark:border-kilimanjaro-600 text-[13px] font-bold text-kilimanjaro-800 dark:text-white hover:border-emerald-500 transition-colors"
                 >
                   <MessageCircle className="w-3.5 h-3.5 text-emerald-500" /> WhatsApp
                 </a>
@@ -127,7 +127,7 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className="block text-[11px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
+          <label className="block text-[13px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
             Your Full Name *
           </label>
           <input
@@ -140,7 +140,7 @@ export function ContactForm() {
           />
         </div>
         <div>
-          <label className="block text-[11px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
+          <label className="block text-[13px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
             Email Address *
           </label>
           <input
@@ -156,7 +156,7 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className="block text-[11px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
+          <label className="block text-[13px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
             Phone / WhatsApp (Optional)
           </label>
           <input
@@ -168,7 +168,7 @@ export function ContactForm() {
           />
         </div>
         <div>
-          <label className="block text-[11px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
+          <label className="block text-[13px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
             Inquiry Topic
           </label>
           <select
@@ -188,7 +188,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label className="block text-[11px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
+        <label className="block text-[13px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-200 mb-1.5">
           Your Message *
         </label>
         <textarea

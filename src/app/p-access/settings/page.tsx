@@ -87,7 +87,7 @@ export default function AdminSettingsPage() {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <Label className="text-white font-bold text-sm uppercase tracking-widest">Webhook URL</Label>
-                    <button onClick={testN8N} className="text-[10px] font-black text-amber-400 hover:text-white transition-colors uppercase tracking-widest bg-amber-400/10 px-3 py-1 rounded-full">Test Connection</button>
+                    <button onClick={testN8N} className="text-xs font-black text-amber-400 hover:text-white transition-colors uppercase tracking-widest bg-amber-400/10 px-3 py-1 rounded-full">Test Connection</button>
                   </div>
                   <div className="relative">
                     <LinkIcon className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" />
@@ -98,7 +98,7 @@ export default function AdminSettingsPage() {
                       className="bg-white/5 border-white/10 rounded-2xl h-14 pl-12 text-sm text-white"
                     />
                   </div>
-                  <p className="text-[10px] text-slate-500 italic ml-1">Payload includes: sectorTitle, description, and eventSource.</p>
+                  <p className="text-xs text-slate-500 italic ml-1">Payload includes: sectorTitle, description, and eventSource.</p>
                 </div>
 
                 <div className="flex items-center justify-between pt-4 border-t border-white/5">
@@ -152,7 +152,7 @@ export default function AdminSettingsPage() {
             <Card className="bg-slate-900/40 border-white/5 rounded-[2.5rem]">
               <CardContent className="p-8 space-y-6">
                 <div className="space-y-2">
-                  <Label className="text-[10px] uppercase font-black tracking-widest text-slate-500 ml-1">Firestore Identity</Label>
+                  <Label className="text-xs uppercase font-black tracking-widest text-slate-500 ml-1">Firestore Identity</Label>
                   <Input readOnly value="studio-1122358101-f5340" className="bg-white/5 border-white/10 rounded-xl h-12 text-slate-400 font-mono" />
                 </div>
               </CardContent>

@@ -65,8 +65,8 @@ function GuidesContent() {
           <FadeIn direction="left">
             <div className="space-y-3">
               <div className="flex items-center gap-3">
-                <Badge variant="outline" className="border-primary/20 text-primary bg-primary/5 uppercase tracking-[0.2em] font-black text-[9px]">Portal Directory</Badge>
-                <div className="text-[9px] font-black uppercase tracking-widest text-muted-foreground">Intelligence v2.0</div>
+                <Badge variant="outline" className="border-primary/20 text-primary bg-primary/5 uppercase tracking-[0.2em] font-black text-xs">Portal Directory</Badge>
+                <div className="text-xs font-black uppercase tracking-widest text-muted-foreground">Intelligence v2.0</div>
               </div>
               <h1 className="text-5xl font-headline font-black tracking-tighter text-foreground uppercase leading-[0.9]">
                 Expert <span className="gradient-tanzania-text italic">Manuals.</span>
@@ -117,7 +117,7 @@ function GuidesContent() {
         <section className="space-y-8">
           <div className="flex items-center justify-between border-b pb-4">
             <h2 className="text-2xl font-headline font-bold uppercase tracking-tight">Sector Index</h2>
-            <span className="text-[10px] font-black uppercase tracking-widest text-muted-foreground">
+            <span className="text-xs font-black uppercase tracking-widest text-muted-foreground">
               {filteredStatic.length + filteredDynamic.length} Manuals Found
             </span>
           </div>
@@ -132,7 +132,7 @@ function GuidesContent() {
                         <div className="w-12 h-12 rounded-2xl gradient-tanzania flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform">
                           <sector.icon className="w-6 h-6" />
                         </div>
-                        <Badge variant="outline" className="text-[9px] uppercase font-black tracking-tighter opacity-60 border-primary/20 text-primary">{sector.tag}</Badge>
+                        <Badge variant="outline" className="text-xs uppercase font-black tracking-tighter opacity-60 border-primary/20 text-primary">{sector.tag}</Badge>
                       </div>
                       <div className="space-y-2">
                         <h3 className="text-xl font-headline font-bold group-hover:text-primary transition-colors">{sector.title}</h3>
@@ -142,7 +142,7 @@ function GuidesContent() {
                       </div>
                     </div>
                     <div className="pt-4 border-t border-primary/5 flex items-center justify-between">
-                      <span className="text-[10px] font-black uppercase tracking-widest text-primary opacity-0 group-hover:opacity-100 transition-opacity">Open Manual</span>
+                      <span className="text-xs font-black uppercase tracking-widest text-primary opacity-0 group-hover:opacity-100 transition-opacity">Open Manual</span>
                       <ArrowRight className="w-4 h-4 text-primary translate-x-[-10px] opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all" />
                     </div>
                   </Card>
@@ -159,7 +159,7 @@ function GuidesContent() {
                         <div className="w-12 h-12 rounded-2xl bg-primary flex items-center justify-center text-white">
                           <FileText className="w-6 h-6" />
                         </div>
-                        <Badge className="bg-primary/20 text-primary border-primary/20 text-[9px] font-black uppercase">AI Updated</Badge>
+                        <Badge className="bg-primary/20 text-primary border-primary/20 text-xs font-black uppercase">AI Updated</Badge>
                       </div>
                       <div className="space-y-2">
                         <h3 className="text-xl font-headline font-bold">{sector.title}</h3>
@@ -169,7 +169,7 @@ function GuidesContent() {
                       </div>
                     </div>
                     <div className="pt-4 border-t border-primary/5">
-                      <p className="text-[10px] font-black uppercase tracking-widest text-primary italic">Expert insight linked.</p>
+                      <p className="text-xs font-black uppercase tracking-widest text-primary italic">Expert insight linked.</p>
                     </div>
                   </Card>
                 </div>

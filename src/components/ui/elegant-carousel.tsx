@@ -153,7 +153,7 @@ export function ElegantCarousel() {
               className={`carousel-collection-num flex items-center gap-3 mb-6 transition-all duration-500 ${isTransitioning ? 'opacity-0 translate-y-2' : 'opacity-100 translate-y-0'}`}
             >
               <span className="carousel-num-line w-8 h-[2px] bg-tanzania-500/50" />
-              <span className="carousel-num-text font-mono text-[10px] font-black uppercase tracking-widest text-muted-foreground">
+              <span className="carousel-num-text font-mono text-xs font-black uppercase tracking-widest text-muted-foreground">
                 {String(currentIndex + 1).padStart(2, '0')} / {String(slides.length).padStart(2, '0')}
               </span>
             </div>
@@ -246,7 +246,7 @@ export function ElegantCarousel() {
                 }}
               />
             </div>
-            <span className={`carousel-progress-label text-[10px] md:text-xs font-bold uppercase transition-all duration-300 ${index === currentIndex ? 'text-white opacity-100' : 'text-white/40 opacity-40'}`}>{slide.title}</span>
+            <span className={`carousel-progress-label text-xs md:text-xs font-bold uppercase transition-all duration-300 ${index === currentIndex ? 'text-white opacity-100' : 'text-white/40 opacity-40'}`}>{slide.title}</span>
           </button>
         ))}
       </div>

@@ -106,7 +106,7 @@ export default function AdminContentPage() {
                 <Sparkles className="w-5 h-5 text-purple-400" /> Sector Repository
               </h2>
               {settings?.n8nWebhookUrl && (
-                <Badge className="bg-amber-400/10 text-amber-400 border-amber-400/20 font-black text-[9px] uppercase tracking-widest">
+                <Badge className="bg-amber-400/10 text-amber-400 border-amber-400/20 font-black text-xs uppercase tracking-widest">
                    N8N Automation Ready
                 </Badge>
               )}

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     title: meta.ogTitle,
     description: meta.ogDescription,
     locale: "en_US",
-    images: [{ url: "https://www.tanzaniareach.com/og-image.png", width: 1200, height: 630 }],
+    images: [{ url: "https://res.cloudinary.com/dwykuhmp5/image/upload/v1784202052/tanzania_connect/static/zanzibar-beach.jpg" }],
   },
 };
 

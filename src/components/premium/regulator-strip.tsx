@@ -72,13 +72,13 @@ export function RegulatorStrip({
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-tanzania-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-tanzania-600"></span>
             </span>
-            <p className="font-mono text-[10px] uppercase tracking-[0.25em] font-bold text-tanzania-600 dark:text-tanzania-400">
+            <p className="font-mono text-xs uppercase tracking-[0.25em] font-bold text-tanzania-600 dark:text-tanzania-400">
               Verified Institutions & Regulatory Framework
             </p>
           </div>
         )}
         {caption && (
-          <p className="hidden sm:block text-[11px] text-kilimanjaro-500 dark:text-tanzania-400 italic max-w-md text-right">
+          <p className="hidden sm:block text-[13px] text-kilimanjaro-500 dark:text-tanzania-400 italic max-w-md text-right">
             {caption}
           </p>
         )}

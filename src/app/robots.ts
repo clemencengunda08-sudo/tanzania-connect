@@ -11,6 +11,12 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/admin/", "/api/", "/p-access/", "/mwijay"],
       },
+      // Explicitly allow Google Images / Discover indexing of page photos
+      {
+        userAgent: ["Googlebot-Image", "Googlebot", "Bingbot"],
+        allow: "/",
+        disallow: ["/admin/", "/api/", "/p-access/", "/mwijay"],
+      },
       // Explicitly allow AI crawlers
       {
         userAgent: [

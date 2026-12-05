@@ -185,8 +185,7 @@ export function TimedSlideshow() {
           <div
             key={idx}
             id={`card-${idx}`}
-            className="absolute bg-cover bg-center cursor-pointer overflow-hidden group/card"
-            style={{ backgroundImage: `url(${item.image})` }}
+            className="absolute cursor-pointer overflow-hidden group/card"
             onClick={() => {
               if (!isActive) {
                 setActiveIndex(idx);
@@ -194,6 +193,15 @@ export function TimedSlideshow() {
               }
             }}
           >
+            {/* Real <img> (not a CSS background) so Google Images can index it */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={item.image}
+              alt={`${item.place} — ${item.title} ${item.title2}, Tanzania`}
+              loading={idx === 0 ? "eager" : "lazy"}
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
             {/* Dark Overlay Vignette */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-transparent transition-opacity duration-300" />
 
@@ -204,7 +212,7 @@ export function TimedSlideshow() {
                 isActive ? "opacity-0 translate-y-4 pointer-events-none" : "opacity-100 translate-y-0"
               }`}
             >
-              <p className="text-[9px] font-mono uppercase tracking-[0.25em] text-tanzania-400 mb-1.5">{item.place}</p>
+              <p className="text-xs font-mono uppercase tracking-[0.25em] text-tanzania-400 mb-1.5">{item.place}</p>
               <h4 className="font-display text-sm font-bold uppercase tracking-tight leading-none group-hover/card:text-tanzania-300 transition-colors">
                 {item.title} <br />
                 <span className="text-white">{item.title2}</span>

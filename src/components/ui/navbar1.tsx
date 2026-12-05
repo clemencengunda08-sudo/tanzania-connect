@@ -137,7 +137,7 @@ const Navbar1 = ({
                 <motion.div
                   whileHover={{ rotate: 12, scale: 1.05 }}
                   transition={{ type: "spring", stiffness: 300, damping: 20 }}
-                  className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-tanzania-500 via-tanzania-600 to-tanzania-800 flex items-center justify-center text-white text-[10px] font-black shadow-lg shadow-tanzania-500/30"
+                  className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-tanzania-500 via-tanzania-600 to-tanzania-800 flex items-center justify-center text-white text-xs font-black shadow-lg shadow-tanzania-500/30"
                 >
                   <span className="relative z-10">TR</span>
                   <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-tanzania-300 to-zanzibar-400 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -146,7 +146,7 @@ const Navbar1 = ({
                   <span className="text-base font-black tracking-tighter uppercase leading-none">
                     {logo.title}
                   </span>
-                  <span className="text-[9px] font-mono uppercase tracking-[0.2em] text-tanzania-600 dark:text-tanzania-400 leading-none mt-0.5">
+                  <span className="text-xs font-mono uppercase tracking-[0.2em] text-tanzania-600 dark:text-tanzania-400 leading-none mt-0.5">
                     Tanzania Reach
                   </span>
                 </div>

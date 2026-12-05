@@ -59,7 +59,7 @@ export function SectorBreakdown() {
                   <span className="text-base">{sectorEmoji[sector] || '📄'}</span>
                   {sector}
                 </span>
-                <span className="text-[10px] font-black font-mono text-slate-500">
+                <span className="text-xs font-black font-mono text-slate-500">
                   {count}
                 </span>
               </div>

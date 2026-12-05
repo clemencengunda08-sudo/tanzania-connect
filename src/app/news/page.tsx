@@ -55,7 +55,7 @@ export default function NewsPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-end">
               <div>
                 {/* Live badge */}
-                <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-zanzibar-500/10 text-zanzibar-600 dark:text-zanzibar-400 text-[10px] font-black uppercase tracking-[0.2em] border border-zanzibar-500/20 mb-4 sm:mb-6">
+                <div className="inline-flex items-center gap-2 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-zanzibar-500/10 text-zanzibar-600 dark:text-zanzibar-400 text-xs font-black uppercase tracking-[0.2em] border border-zanzibar-500/20 mb-4 sm:mb-6">
                   <Radio className="w-3 h-3 animate-pulse" />
                   Live feed · Auto-refreshed
                 </div>
@@ -86,7 +86,7 @@ export default function NewsPage() {
                     <p className="text-xl sm:text-2xl font-black text-kilimanjaro-900 dark:text-tanzania-50 leading-none mb-1">
                       {stat.value}
                     </p>
-                    <p className="text-[9px] sm:text-[10px] uppercase tracking-widest text-kilimanjaro-500 dark:text-tanzania-400 font-medium">
+                    <p className="text-xs sm:text-xs uppercase tracking-widest text-kilimanjaro-500 dark:text-tanzania-400 font-medium">
                       {stat.label}
                     </p>
                   </div>
@@ -139,7 +139,7 @@ export default function NewsPage() {
                   original publishers — we are not the author.
                 </p>
                 <div className="mt-6 pt-6 border-t border-tanzania-50/10">
-                  <p className="text-[10px] uppercase tracking-[0.2em] text-tanzania-400 font-medium">
+                  <p className="text-xs uppercase tracking-[0.2em] text-tanzania-400 font-medium">
                     Sources verified by
                   </p>
                   <p className="text-sm font-bold mt-1 text-tanzania-300">
@@ -194,7 +194,7 @@ export default function NewsPage() {
                         sizes="(max-width: 768px) 50vw, 25vw"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-2.5">
-                        <span className="text-[10px] font-black uppercase tracking-widest text-white">{img.name}</span>
+                        <span className="text-xs font-black uppercase tracking-widest text-white">{img.name}</span>
                       </div>
                     </div>
                   ))}
@@ -206,7 +206,7 @@ export default function NewsPage() {
                 href="/guides"
                 className="block rounded-3xl p-5 sm:p-8 bg-tanzania-500 text-white hover:bg-tanzania-600 transition-colors group"
               >
-                <p className="text-[10px] uppercase tracking-[0.2em] font-black opacity-70 mb-3">
+                <p className="text-xs uppercase tracking-[0.2em] font-black opacity-70 mb-3">
                   Expert portal
                 </p>
                 <h3 className="font-display text-lg font-medium leading-tight mb-4 tracking-tight">

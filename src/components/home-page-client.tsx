@@ -234,7 +234,7 @@ export function HomePageClient() {
               <RevealOnScroll>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tanzania-500/10 border border-tanzania-500/20 mb-2">
                   <Sparkles className="w-3.5 h-3.5 text-tanzania-500" />
-                  <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-tanzania-600 dark:text-tanzania-400">
+                  <span className="font-mono text-[13px] font-semibold uppercase tracking-wider text-tanzania-600 dark:text-tanzania-400">
                     Curated Intelligence
                   </span>
                 </div>
@@ -311,7 +311,7 @@ export function HomePageClient() {
                             <div className="w-9 h-9 rounded-xl bg-tanzania-500/10 text-tanzania-600 dark:text-tanzania-400 flex items-center justify-center transition-transform group-hover:scale-110 group-hover:rotate-3 duration-300">
                               <Icon className="w-4 h-4" strokeWidth={1.5} />
                             </div>
-                            <span className="font-mono text-[9px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-tanzania-500/10 text-tanzania-600 dark:text-tanzania-400 border border-tanzania-500/20">
+                            <span className="font-mono text-xs uppercase tracking-wider px-2 py-0.5 rounded-full bg-tanzania-500/10 text-tanzania-600 dark:text-tanzania-400 border border-tanzania-500/20">
                               {tag}
                             </span>
                           </div>
@@ -326,7 +326,7 @@ export function HomePageClient() {
                           <span className="text-xs font-medium text-tanzania-600 dark:text-tanzania-400 flex items-center gap-1 group-hover:gap-1.5 transition-all">
                             View Guide <ArrowRight className="w-3 h-3" />
                           </span>
-                          <span className="font-mono text-[10px] text-kilimanjaro-400 dark:text-tanzania-400">
+                          <span className="font-mono text-xs text-kilimanjaro-400 dark:text-tanzania-400">
                             0{i + 1}
                           </span>
                         </div>
@@ -388,7 +388,7 @@ export function HomePageClient() {
         {/* ============== INSTITUTIONS — scrolling marquee strip ============== */}
         <section className="relative border-y border-kilimanjaro-900/10 dark:border-tanzania-50/10 bg-tanzania-100/30 dark:bg-kilimanjaro-900/30 overflow-hidden py-2">
           <div className="max-w-[1600px] mx-auto px-6 md:px-12 lg:px-24 pt-3">
-            <p className="text-center text-[11px] font-medium text-kilimanjaro-400 dark:text-tanzania-400/70 uppercase tracking-widest">
+            <p className="text-center text-[13px] font-medium text-kilimanjaro-400 dark:text-tanzania-400/70 uppercase tracking-widest">
               Indexing the institutions that move Tanzania
             </p>
           </div>
@@ -420,7 +420,7 @@ export function HomePageClient() {
               <div className="relative z-10 text-center max-w-3xl mx-auto">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-tanzania-500/10 border border-tanzania-500/20 mb-6">
                   <span className="w-2 h-2 rounded-full bg-tanzania-500 animate-pulse" />
-                  <span className="font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-tanzania-600 dark:text-tanzania-400">
+                  <span className="font-mono text-xs font-bold uppercase tracking-[0.2em] text-tanzania-600 dark:text-tanzania-400">
                     Fursa za Uwekezaji · Investment Corridors
                   </span>
                 </div>
@@ -439,7 +439,7 @@ export function HomePageClient() {
                 {/* 3 Executive Opportunity Pillars */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-left mb-10">
                   <div className="p-4 rounded-2xl bg-white/70 dark:bg-kilimanjaro-800/40 border border-kilimanjaro-900/5 dark:border-white/5 backdrop-blur-sm">
-                    <div className="text-[10px] font-bold uppercase tracking-widest text-tanzania-600 dark:text-tanzania-400 mb-1">
+                    <div className="text-xs font-bold uppercase tracking-widest text-tanzania-600 dark:text-tanzania-400 mb-1">
                       TIC Strategic Status
                     </div>
                     <div className="text-xs font-medium text-kilimanjaro-800 dark:text-tanzania-100">
@@ -447,7 +447,7 @@ export function HomePageClient() {
                     </div>
                   </div>
                   <div className="p-4 rounded-2xl bg-white/70 dark:bg-kilimanjaro-800/40 border border-kilimanjaro-900/5 dark:border-white/5 backdrop-blur-sm">
-                    <div className="text-[10px] font-bold uppercase tracking-widest text-tanzania-600 dark:text-tanzania-400 mb-1">
+                    <div className="text-xs font-bold uppercase tracking-widest text-tanzania-600 dark:text-tanzania-400 mb-1">
                       SEZ & Corridors
                     </div>
                     <div className="text-xs font-medium text-kilimanjaro-800 dark:text-tanzania-100">
@@ -455,7 +455,7 @@ export function HomePageClient() {
                     </div>
                   </div>
                   <div className="p-4 rounded-2xl bg-white/70 dark:bg-kilimanjaro-800/40 border border-kilimanjaro-900/5 dark:border-white/5 backdrop-blur-sm">
-                    <div className="text-[10px] font-bold uppercase tracking-widest text-tanzania-600 dark:text-tanzania-400 mb-1">
+                    <div className="text-xs font-bold uppercase tracking-widest text-tanzania-600 dark:text-tanzania-400 mb-1">
                       Capital Security
                     </div>
                     <div className="text-xs font-medium text-kilimanjaro-800 dark:text-tanzania-100">

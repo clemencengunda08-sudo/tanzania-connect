@@ -32,7 +32,7 @@ export function QueryFeed() {
         </div>
         <div className="flex items-center gap-1.5">
           <div className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-          <span className="text-[10px] uppercase font-black tracking-widest text-slate-500">Live Feed</span>
+          <span className="text-xs uppercase font-black tracking-widest text-slate-500">Live Feed</span>
         </div>
       </div>
 
@@ -59,10 +59,10 @@ export function QueryFeed() {
                 {q.query}
               </p>
               <div className="flex flex-col items-end gap-2 shrink-0">
-                <span className={`text-[10px] font-black uppercase tracking-tighter px-2 py-0.5 rounded border ${confidenceColor[q.confidence]}`}>
+                <span className={`text-xs font-black uppercase tracking-tighter px-2 py-0.5 rounded border ${confidenceColor[q.confidence]}`}>
                   {q.confidence}
                 </span>
-                <span className="flex items-center gap-1 text-[10px] text-slate-600">
+                <span className="flex items-center gap-1 text-xs text-slate-600">
                   <Clock className="w-2.5 h-2.5" />
                   {timeAgo(q.timestamp)}
                 </span>

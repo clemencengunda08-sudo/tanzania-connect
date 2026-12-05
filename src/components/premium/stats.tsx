@@ -110,7 +110,7 @@ function StatCell({
       className={cn('relative', cellClassName)}
     >
       {indexLabel && (
-        <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-kilimanjaro-500 dark:text-tanzania-300 mb-3">
+        <p className="font-mono text-xs uppercase tracking-[0.3em] text-kilimanjaro-500 dark:text-tanzania-300 mb-3">
           0{index + 1} <span className="text-tanzania-500">/</span> {String(total).padStart(2, '0')}
         </p>
       )}

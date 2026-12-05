@@ -43,7 +43,7 @@ export default function NotFound() {
           </Link>
         </div>
 
-        <p className="text-[10px] font-black uppercase tracking-[0.3em] text-muted-foreground opacity-50 relative z-10 pt-8">
+        <p className="text-xs font-black uppercase tracking-[0.3em] text-muted-foreground opacity-50 relative z-10 pt-8">
           tanzaniareach.com &bull; Expert Portal 2026
         </p>
       </div>

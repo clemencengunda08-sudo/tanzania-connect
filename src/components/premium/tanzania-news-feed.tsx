@@ -114,8 +114,8 @@ export function SourceLogo({ source }: { source: string }) {
   const s = source.toLowerCase();
   if (s.includes('daily news') || s.includes('tsn')) {
     return (
-      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-emerald-950/30 border border-emerald-500/40 text-emerald-700 dark:text-emerald-300 text-[10px] font-black tracking-wider shadow-sm shrink-0">
-        <span className="w-3.5 h-3.5 rounded bg-emerald-700 text-amber-300 font-serif font-black text-[8px] flex items-center justify-center border border-amber-400/30 shadow-inner">
+      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-emerald-950/30 border border-emerald-500/40 text-emerald-700 dark:text-emerald-300 text-xs font-black tracking-wider shadow-sm shrink-0">
+        <span className="w-5 h-5 shrink-0 rounded bg-emerald-700 text-amber-300 font-serif font-black text-xs flex items-center justify-center border border-amber-400/30 shadow-inner">
           TSN
         </span>
         DAILY NEWS
@@ -124,8 +124,8 @@ export function SourceLogo({ source }: { source: string }) {
   }
   if (s.includes('citizen')) {
     return (
-      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-red-950/30 border border-red-500/40 text-red-700 dark:text-red-300 text-[10px] font-black tracking-wider shadow-sm shrink-0">
-        <span className="w-3.5 h-3.5 rounded bg-red-600 text-white font-sans font-black text-[8px] flex items-center justify-center shadow-inner">
+      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-red-950/30 border border-red-500/40 text-red-700 dark:text-red-300 text-xs font-black tracking-wider shadow-sm shrink-0">
+        <span className="w-5 h-5 shrink-0 rounded bg-red-600 text-white font-sans font-black text-xs flex items-center justify-center shadow-inner">
           TC
         </span>
         THE CITIZEN
@@ -134,8 +134,8 @@ export function SourceLogo({ source }: { source: string }) {
   }
   if (s.includes('mwananchi')) {
     return (
-      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-amber-950/30 border border-amber-500/40 text-amber-800 dark:text-amber-300 text-[10px] font-black tracking-wider shadow-sm shrink-0">
-        <span className="w-3.5 h-3.5 rounded bg-neutral-900 text-amber-400 font-black text-[9px] flex items-center justify-center border border-amber-500/50 shadow-inner">
+      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-amber-950/30 border border-amber-500/40 text-amber-800 dark:text-amber-300 text-xs font-black tracking-wider shadow-sm shrink-0">
+        <span className="w-5 h-5 shrink-0 rounded bg-neutral-900 text-amber-400 font-black text-xs flex items-center justify-center border border-amber-500/50 shadow-inner">
           M
         </span>
         MWANANCHI
@@ -144,8 +144,8 @@ export function SourceLogo({ source }: { source: string }) {
   }
   if (s.includes('ipp') || s.includes('guardian') || s.includes('nipashe')) {
     return (
-      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-blue-950/30 border border-blue-500/40 text-blue-700 dark:text-blue-300 text-[10px] font-black tracking-wider shadow-sm shrink-0">
-        <span className="w-3.5 h-3.5 rounded bg-blue-700 text-white font-black text-[8px] flex items-center justify-center shadow-inner">
+      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-blue-950/30 border border-blue-500/40 text-blue-700 dark:text-blue-300 text-xs font-black tracking-wider shadow-sm shrink-0">
+        <span className="w-5 h-5 shrink-0 rounded bg-blue-700 text-white font-black text-xs flex items-center justify-center shadow-inner">
           IPP
         </span>
         IPP MEDIA
@@ -154,8 +154,8 @@ export function SourceLogo({ source }: { source: string }) {
   }
   if (s.includes('east') || s.includes('african')) {
     return (
-      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-indigo-950/30 border border-indigo-500/40 text-indigo-700 dark:text-indigo-300 text-[10px] font-black tracking-wider shadow-sm shrink-0">
-        <span className="w-3.5 h-3.5 rounded bg-indigo-700 text-white font-serif font-black text-[8px] flex items-center justify-center shadow-inner">
+      <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-indigo-950/30 border border-indigo-500/40 text-indigo-700 dark:text-indigo-300 text-xs font-black tracking-wider shadow-sm shrink-0">
+        <span className="w-5 h-5 shrink-0 rounded bg-indigo-700 text-white font-serif font-black text-xs flex items-center justify-center shadow-inner">
           EA
         </span>
         THE EASTAFRICAN
@@ -163,7 +163,7 @@ export function SourceLogo({ source }: { source: string }) {
     );
   }
   return (
-    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-kilimanjaro-200/70 dark:bg-kilimanjaro-700/80 border border-kilimanjaro-400/30 dark:border-kilimanjaro-500/50 text-kilimanjaro-800 dark:text-tanzania-100 text-[10px] font-bold tracking-wider shrink-0">
+    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-kilimanjaro-200/70 dark:bg-kilimanjaro-700/80 border border-kilimanjaro-400/30 dark:border-kilimanjaro-500/50 text-kilimanjaro-800 dark:text-tanzania-100 text-xs font-bold tracking-wider shrink-0">
       {source}
     </span>
   );
@@ -408,12 +408,12 @@ export function TanzaniaNewsFeed({ className, limit = 15 }: { className?: string
                 Live · Tanzania Newsroom
               </h3>
               {instantLoaded && (
-                <span className="inline-flex items-center gap-0.5 text-[9px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+                <span className="inline-flex items-center gap-0.5 text-xs font-bold px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
                   <Zap className="w-2.5 h-2.5" /> Instant
                 </span>
               )}
             </div>
-            <p className="text-[10px] uppercase tracking-widest text-kilimanjaro-500 dark:text-tanzania-400 mt-0.5 flex items-center gap-1.5">
+            <p className="text-xs uppercase tracking-widest text-kilimanjaro-500 dark:text-tanzania-400 mt-0.5 flex items-center gap-1.5">
               <span>{mounted ? lastSync.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }) : '--:--'}</span>
               <span>·</span>
               <span>{TZ_SOURCES.length} sources active</span>
@@ -424,7 +424,7 @@ export function TanzaniaNewsFeed({ className, limit = 15 }: { className?: string
         <button
           onClick={refresh}
           disabled={loading}
-          className="self-start sm:self-auto flex items-center gap-2 px-3 py-1.5 rounded-xl border border-kilimanjaro-200 dark:border-kilimanjaro-600 bg-white/50 dark:bg-kilimanjaro-800 hover:bg-white dark:hover:bg-kilimanjaro-700 text-[11px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-100 transition-all shadow-sm active:scale-95 disabled:opacity-50"
+          className="self-start sm:self-auto flex items-center gap-2 px-3 py-1.5 rounded-xl border border-kilimanjaro-200 dark:border-kilimanjaro-600 bg-white/50 dark:bg-kilimanjaro-800 hover:bg-white dark:hover:bg-kilimanjaro-700 text-[13px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:text-tanzania-100 transition-all shadow-sm active:scale-95 disabled:opacity-50"
         >
           <RefreshCw className={cn('w-3 h-3', loading && 'animate-spin')} />
           {loading ? 'Refreshing...' : 'Sync News'}
@@ -448,7 +448,7 @@ export function TanzaniaNewsFeed({ className, limit = 15 }: { className?: string
             >
               {cat.label}
               {cat.id !== 'all' && (
-                <span className="ml-1.5 text-[10px] opacity-70">
+                <span className="ml-1.5 text-xs opacity-70">
                   ({news.filter(n => n.category === cat.id).length})
                 </span>
               )}
@@ -490,12 +490,12 @@ export function TanzaniaNewsFeed({ className, limit = 15 }: { className?: string
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-1.5 sm:gap-2 mb-1 sm:mb-1.5 flex-wrap">
                       <span className={cn('w-1.5 h-1.5 rounded-full shrink-0', style.dot)} />
-                      <span className={cn('px-2 py-0.5 text-[9px] font-black uppercase tracking-wider rounded-full border', style.badge)}>
+                      <span className={cn('px-2 py-0.5 text-xs font-black uppercase tracking-wider rounded-full border', style.badge)}>
                         {item.category}
                       </span>
                       <SourceLogo source={item.source} />
-                      <span className="text-[10px] text-kilimanjaro-400 dark:text-kilimanjaro-400">·</span>
-                      <span className="text-[10px] text-kilimanjaro-500 dark:text-tanzania-300 font-medium flex items-center gap-1">
+                      <span className="text-xs text-kilimanjaro-400 dark:text-kilimanjaro-400">·</span>
+                      <span className="text-xs text-kilimanjaro-500 dark:text-tanzania-300 font-medium flex items-center gap-1">
                         <Clock className="w-2.5 h-2.5" /> {mounted ? timeAgo(item.pubDate) : 'recently'}
                       </span>
                     </div>
@@ -535,7 +535,7 @@ export function TanzaniaNewsFeed({ className, limit = 15 }: { className?: string
         )}
       </div>
 
-      <div className="flex items-center justify-between mt-5 pt-3 border-t border-kilimanjaro-900/5 dark:border-tanzania-50/10 text-[10px] text-kilimanjaro-400 dark:text-tanzania-500">
+      <div className="flex items-center justify-between mt-5 pt-3 border-t border-kilimanjaro-900/5 dark:border-tanzania-50/10 text-xs text-kilimanjaro-400 dark:text-tanzania-500">
         <span className="uppercase tracking-widest">
           Verified RSS Feeds
         </span>

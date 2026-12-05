@@ -37,7 +37,7 @@ export function Marquee({
     if (isRich) {
       const inner = (
         <span className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-xl bg-white/70 dark:bg-kilimanjaro-900/60 border border-kilimanjaro-900/8 dark:border-tanzania-50/10 shadow-sm hover:shadow-md hover:border-tanzania-500/30 hover:bg-white dark:hover:bg-kilimanjaro-850 hover:scale-[1.02] transition-all duration-200 shrink-0 backdrop-blur-md group/pill">
-          <span className="inline-flex items-center justify-center px-2 py-0.5 rounded-md bg-tanzania-500/10 dark:bg-tanzania-500/20 text-tanzania-700 dark:text-tanzania-300 font-mono text-[11px] font-black tracking-wider border border-tanzania-500/20 group-hover/pill:bg-tanzania-600 group-hover/pill:text-white transition-colors shrink-0">
+          <span className="inline-flex items-center justify-center px-2 py-0.5 rounded-md bg-tanzania-500/10 dark:bg-tanzania-500/20 text-tanzania-700 dark:text-tanzania-300 font-mono text-[13px] font-black tracking-wider border border-tanzania-500/20 group-hover/pill:bg-tanzania-600 group-hover/pill:text-white transition-colors shrink-0">
             {it.label}
           </span>
           <div className="flex flex-col text-left min-w-0">
@@ -47,7 +47,7 @@ export function Marquee({
               </span>
             )}
             {it.sublabel && (
-              <span className="text-[10px] text-kilimanjaro-500 dark:text-tanzania-400 font-medium truncate max-w-[160px]">
+              <span className="text-xs text-kilimanjaro-500 dark:text-tanzania-400 font-medium truncate max-w-[160px]">
                 {it.sublabel}
               </span>
             )}

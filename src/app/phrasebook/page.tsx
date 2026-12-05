@@ -100,7 +100,7 @@ export default function PhrasebookPage() {
               <div className="p-2.5 bg-primary/10 rounded-xl">
                 <Languages className="h-6 w-6 text-primary" />
               </div>
-              <Badge variant="outline" className="border-primary/20 text-primary font-black uppercase tracking-widest text-[10px]">Expert Language Guide</Badge>
+              <Badge variant="outline" className="border-primary/20 text-primary font-black uppercase tracking-widest text-xs">Expert Language Guide</Badge>
             </div>
             <h1 className="text-4xl md:text-6xl font-headline font-black tracking-tighter text-foreground uppercase leading-[0.9]">
               Swahili <span className="gradient-tanzania-text italic">Phrasebook.</span>
@@ -118,7 +118,7 @@ export default function PhrasebookPage() {
               className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex items-end p-6">
-              <span className="text-[10px] font-black uppercase tracking-widest text-white">Maasai Culture, Ngorongoro</span>
+              <span className="text-xs font-black uppercase tracking-widest text-white">Maasai Culture, Ngorongoro</span>
             </div>
           </div>
         </div>
@@ -126,8 +126,8 @@ export default function PhrasebookPage() {
         <div className="space-y-2">
           {/* Scroll swipe indicator for mobile triggers list */}
           <div className="flex items-center justify-between w-full px-1 md:hidden">
-            <span className="text-[10px] uppercase tracking-wider font-black text-muted-foreground/60">Categories</span>
-            <span className="text-[10px] uppercase tracking-wider font-black text-primary animate-pulse">Swipe left for more (SOS) ➔</span>
+            <span className="text-xs uppercase tracking-wider font-black text-muted-foreground/60">Categories</span>
+            <span className="text-xs uppercase tracking-wider font-black text-primary animate-pulse">Swipe left for more (SOS) ➔</span>
           </div>
 
           <Tabs defaultValue="greetings" className="w-full">
@@ -185,7 +185,7 @@ export default function PhrasebookPage() {
                             </div>
                             {item.response !== "-" && (
                               <div className="px-6 py-4 md:px-8 md:py-5 rounded-3xl bg-secondary/10 text-secondary font-bold text-sm md:text-base border border-secondary/20 flex flex-col shrink-0">
-                                <span className="text-[10px] uppercase tracking-widest opacity-60 mb-2 font-black">Common Response</span>
+                                <span className="text-xs uppercase tracking-widest opacity-60 mb-2 font-black">Common Response</span>
                                 {item.response}
                               </div>
                             )}
@@ -207,7 +207,7 @@ export default function PhrasebookPage() {
                           className="object-cover"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-6">
-                          <span className="text-[10px] font-black uppercase tracking-widest text-white">{tabMedia.label}</span>
+                          <span className="text-xs font-black uppercase tracking-widest text-white">{tabMedia.label}</span>
                         </div>
                       </div>
                       <Card className="border-none shadow-sm rounded-[2.5rem] bg-muted/30 p-6 space-y-3">

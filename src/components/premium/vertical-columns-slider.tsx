@@ -113,7 +113,7 @@ export function VerticalColumnsSlider() {
       className="vertical-columns-section relative px-6 md:px-12 lg:px-24 py-12 md:py-20 overflow-hidden max-w-[1400px] mx-auto bg-tanzania-50/50 dark:bg-kilimanjaro-950/20"
     >
       <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
-        <Badge variant="outline" className="border-tanzania-500/30 text-tanzania-600 dark:text-tanzania-400 bg-tanzania-500/10 uppercase tracking-[0.2em] font-black text-[9px] px-3 py-1">
+        <Badge variant="outline" className="border-tanzania-500/30 text-tanzania-600 dark:text-tanzania-400 bg-tanzania-500/10 uppercase tracking-[0.2em] font-black text-xs px-3 py-1">
           Scenic Parallax
         </Badge>
         <h3 className="font-display text-2xl md:text-4xl font-bold tracking-tight text-kilimanjaro-950 dark:text-tanzania-50 leading-tight">
@@ -141,7 +141,7 @@ export function VerticalColumnsSlider() {
                   className="object-cover object-center transition-transform duration-500 hover:scale-105"
                 />
                 <div className="absolute top-3 left-3 z-10">
-                  <Badge className="bg-black/60 backdrop-blur-md text-white font-semibold text-[9px] px-3 py-1 uppercase tracking-wider rounded-full border border-white/15">
+                  <Badge className="bg-black/60 backdrop-blur-md text-white font-semibold text-xs px-3 py-1 uppercase tracking-wider rounded-full border border-white/15">
                     {item.badge}
                   </Badge>
                 </div>
@@ -175,7 +175,7 @@ export function VerticalColumnsSlider() {
                   className="object-cover object-center transition-transform duration-500 hover:scale-105"
                 />
                 <div className="absolute top-3 left-3 z-10">
-                  <Badge className="bg-black/60 backdrop-blur-md text-white font-semibold text-[9px] px-3 py-1 uppercase tracking-wider rounded-full border border-white/15">
+                  <Badge className="bg-black/60 backdrop-blur-md text-white font-semibold text-xs px-3 py-1 uppercase tracking-wider rounded-full border border-white/15">
                     {item.badge}
                   </Badge>
                 </div>

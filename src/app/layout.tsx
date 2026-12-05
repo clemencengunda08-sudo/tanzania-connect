@@ -80,7 +80,7 @@ export const metadata: Metadata = {
     description: "Tanzania Reach is your independent digital gateway for navigating life, investment, and business in Tanzania. Expert manuals, legal guides, and sector insights.",
     images: [
       {
-        url: "/og-image.png",
+        url: "https://www.tanzaniareach.com/og-image.png",
         width: 1200,
         height: 630,
         alt: "Tanzania Reach - Expert Portal for Investors & Professionals",
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Tanzania Reach | Expert Portal for Investors & Professionals",
     description: "Tanzania Reach is your independent digital gateway for navigating life, investment, and business in Tanzania.",
-    images: ["/og-image.png"],
+    images: ["https://www.tanzaniareach.com/og-image.png"],
     creator: "@tanzaniareach",
   },
   other: {

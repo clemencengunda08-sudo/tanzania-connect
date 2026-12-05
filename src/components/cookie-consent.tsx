@@ -182,7 +182,7 @@ function PreferenceToggle({ title, desc, active, disabled = false, onToggle }: {
     <div className="p-4 rounded-2xl bg-primary/5 border border-primary/10 flex items-center justify-between gap-4">
       <div className="space-y-0.5">
         <p className="text-sm font-bold">{title}</p>
-        <p className="text-[10px] text-muted-foreground font-medium">{desc}</p>
+        <p className="text-xs text-muted-foreground font-medium">{desc}</p>
       </div>
       <button 
         onClick={onToggle}

@@ -51,7 +51,7 @@ export function Footer() {
               </div>
               <div>
                 <div className="text-sm font-headline font-black tracking-tight text-kilimanjaro-950 dark:text-white leading-none">Tanzania Reach</div>
-                <div className="text-[9px] uppercase tracking-[0.18em] text-tanzania-500 dark:text-tanzania-300 font-bold mt-0.5">Independent Portal</div>
+                <div className="text-xs uppercase tracking-[0.18em] text-tanzania-500 dark:text-tanzania-300 font-bold mt-0.5">Independent Portal</div>
               </div>
             </Link>
 
@@ -62,17 +62,17 @@ export function Footer() {
 
             {/* Trust badges & contact chips */}
             <div className="flex flex-wrap items-center gap-2 pt-0.5">
-              <div className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-kilimanjaro-900/10 bg-kilimanjaro-50 text-[9px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:border-tanzania-700/50 dark:bg-tanzania-900/60 dark:text-tanzania-200">
+              <div className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-kilimanjaro-900/10 bg-kilimanjaro-50 text-xs font-bold uppercase tracking-wider text-kilimanjaro-700 dark:border-tanzania-700/50 dark:bg-tanzania-900/60 dark:text-tanzania-200">
                 <Shield className="w-2.5 h-2.5 text-tanzania-600 dark:text-tanzania-300" />
                 <span>Educational only</span>
               </div>
-              <div className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-kilimanjaro-900/10 bg-kilimanjaro-50 text-[9px] font-bold uppercase tracking-wider text-kilimanjaro-700 dark:border-tanzania-700/50 dark:bg-tanzania-900/60 dark:text-tanzania-200">
+              <div className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-kilimanjaro-900/10 bg-kilimanjaro-50 text-xs font-bold uppercase tracking-wider text-kilimanjaro-700 dark:border-tanzania-700/50 dark:bg-tanzania-900/60 dark:text-tanzania-200">
                 <Globe className="w-2.5 h-2.5 text-tanzania-600 dark:text-tanzania-300" />
                 <span>v2.0 · 2026</span>
               </div>
               <Link
                 href="/contact"
-                className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-tanzania-500/30 bg-tanzania-500/10 text-[9px] font-bold uppercase tracking-wider text-tanzania-600 dark:text-tanzania-300 hover:bg-tanzania-500/20 transition-colors"
+                className="flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-tanzania-500/30 bg-tanzania-500/10 text-xs font-bold uppercase tracking-wider text-tanzania-600 dark:text-tanzania-300 hover:bg-tanzania-500/20 transition-colors"
               >
                 info@tanzaniareach.com
               </Link>
@@ -98,7 +98,7 @@ export function Footer() {
           {/* Link columns */}
           {Object.entries(FOOTER_LINKS).map(([heading, links]) => (
             <div key={heading} className="md:col-span-2 sm:col-span-4 col-span-6 space-y-2">
-              <div className="text-[10px] font-black uppercase tracking-[0.18em] text-tanzania-600 dark:text-tanzania-300">
+              <div className="text-xs font-black uppercase tracking-[0.18em] text-tanzania-600 dark:text-tanzania-300">
                 {heading}
               </div>
               <ul className="space-y-1.5">
@@ -121,10 +121,10 @@ export function Footer() {
 
         {/* Bottom legal bar */}
         <div className="pt-4 border-t border-kilimanjaro-900/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-2 dark:border-tanzania-800/60">
-          <div className="text-[10px] font-normal text-kilimanjaro-500 dark:text-tanzania-300/60">
+          <div className="text-xs font-normal text-kilimanjaro-500 dark:text-tanzania-300/60">
             © 2026 Tanzania Reach. Independent educational resource. Not affiliated with any Government Agency, Ministry, or Licensed Legal Advisor.
           </div>
-          <div className="flex items-center gap-1.5 text-[10px] font-medium text-kilimanjaro-600 dark:text-tanzania-200/80">
+          <div className="flex items-center gap-1.5 text-xs font-medium text-kilimanjaro-600 dark:text-tanzania-200/80">
             <span>Made by</span>
             <span className="inline-flex items-center gap-1 font-bold text-tanzania-600 dark:text-tanzania-300">
               <span className="w-1.5 h-1.5 rounded-full bg-tanzania-500 inline-block animate-pulse" />

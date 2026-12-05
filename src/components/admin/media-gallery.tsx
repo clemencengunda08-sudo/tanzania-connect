@@ -157,12 +157,12 @@ export function MediaGallery() {
 
               <div className="space-y-4">
                 <div>
-                  <label className="text-[10px] font-black uppercase text-muted-foreground tracking-widest">Filename</label>
+                  <label className="text-xs font-black uppercase text-muted-foreground tracking-widest">Filename</label>
                   <p className="font-mono text-xs break-all">{selected.filename}</p>
                 </div>
 
                 <div>
-                  <label className="text-[10px] font-black uppercase text-muted-foreground tracking-widest">Public URL</label>
+                  <label className="text-xs font-black uppercase text-muted-foreground tracking-widest">Public URL</label>
                   <div className="flex gap-2 mt-1">
                     <input readOnly value={selected.url} className="flex-1 px-3 py-2 rounded-xl bg-muted text-xs font-mono border" />
                     <button onClick={() => handleCopyUrl(selected.url)} className="px-4 py-2 gradient-tanzania text-white rounded-xl text-xs font-bold">
@@ -173,11 +173,11 @@ export function MediaGallery() {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="text-[10px] font-black uppercase text-muted-foreground tracking-widest">File Size</label>
+                    <label className="text-xs font-black uppercase text-muted-foreground tracking-widest">File Size</label>
                     <p className="text-sm font-bold">{(selected.size / 1024 / 1024).toFixed(2)} MB</p>
                   </div>
                   <div>
-                    <label className="text-[10px] font-black uppercase text-muted-foreground tracking-widest">Dimensions</label>
+                    <label className="text-xs font-black uppercase text-muted-foreground tracking-widest">Dimensions</label>
                     <p className="text-sm font-bold">{selected.width && selected.height ? `${selected.width} × ${selected.height}` : "—"}</p>
                   </div>
                 </div>

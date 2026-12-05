@@ -51,7 +51,7 @@ export default function AdminDashboardPage() {
               </div>
               <div className="text-right hidden md:block">
                 <p className="text-xs font-bold text-white leading-none">{admin?.user?.email}</p>
-                <p className="text-[10px] text-slate-500 uppercase font-black tracking-tighter mt-1">{admin?.role}</p>
+                <p className="text-xs text-slate-500 uppercase font-black tracking-tighter mt-1">{admin?.role}</p>
               </div>
             </div>
 

@@ -31,7 +31,7 @@ export function AdminSidebar() {
           <p className="font-headline font-black text-white tracking-tighter text-lg leading-none">
             TANZANIA REACH
           </p>
-          <p className="text-[10px] font-bold uppercase tracking-[0.2em] mt-1 text-slate-500">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] mt-1 text-slate-500">
             Control Portal
           </p>
         </div>

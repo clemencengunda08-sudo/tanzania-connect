@@ -242,9 +242,9 @@ Format your responses using clean markdown (e.g. use **bold** or lists where app
                 <div>
                   <h3 className="font-display text-sm font-semibold tracking-tight text-white flex items-center gap-2">
                     Regulatory Advisor
-                    <span className="text-[9px] px-2 py-0.5 rounded-full bg-tanzania-500/10 text-tanzania-400 font-bold uppercase tracking-wider">Fact-based</span>
+                    <span className="text-xs px-2 py-0.5 rounded-full bg-tanzania-500/10 text-tanzania-400 font-bold uppercase tracking-wider">Fact-based</span>
                   </h3>
-                  <p className="text-[10px] text-tanzania-300/60 font-mono">BRELA · TRA · TIC · IMMIGRATION</p>
+                  <p className="text-xs text-tanzania-300/60 font-mono">BRELA · TRA · TIC · IMMIGRATION</p>
                 </div>
               </div>
               <Button variant="ghost" size="icon" onClick={() => setOpen(false)} className="rounded-full text-tanzania-400 hover:text-white hover:bg-tanzania-500/10">

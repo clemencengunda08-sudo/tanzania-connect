@@ -95,7 +95,7 @@ export function GlobalNav() {
             </div>
             <div className="flex flex-col leading-none">
               <span className={cn(
-                'text-[10px] font-bold uppercase tracking-[0.18em]',
+                'text-xs font-bold uppercase tracking-[0.18em]',
                 isScrolled ? 'text-tanzania-600 dark:text-tanzania-400' : 'text-tanzania-300'
               )}>
                 Tanzania
@@ -181,7 +181,7 @@ export function GlobalNav() {
             <Link
               href="/about"
               className={cn(
-                'hidden md:flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-semibold border transition-all',
+                'hidden md:flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] font-semibold border transition-all',
                 isScrolled
                   ? 'border-slate-200 bg-slate-100/80 text-slate-700 hover:bg-slate-200/80 hover:text-slate-950 dark:border-white/10 dark:bg-white/5 dark:text-white/80 dark:hover:bg-white/10 dark:hover:text-white'
                   : 'border-white/20 bg-white/10 text-white/90 hover:bg-white/20 hover:text-white'
@@ -247,7 +247,7 @@ export function GlobalNav() {
                   </div>
                   <div>
                     <div className="text-xs font-bold text-white">Tanzania Reach</div>
-                    <div className="text-[9px] uppercase tracking-wider text-tanzania-400 font-semibold">Portal Navigation</div>
+                    <div className="text-xs uppercase tracking-wider text-tanzania-400 font-semibold">Portal Navigation</div>
                   </div>
                 </div>
                 <button
@@ -306,7 +306,7 @@ export function GlobalNav() {
                   Expert Manuals →
                 </Link>
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 text-center">
-                  <p className="text-[11px] text-white/60">Direct Advisory & Desk</p>
+                  <p className="text-[13px] text-white/60">Direct Advisory & Desk</p>
                   <a href="tel:+255792867427" className="text-xs font-bold text-tanzania-300 block mt-1 hover:underline">
                     +255 792 867 427
                   </a>

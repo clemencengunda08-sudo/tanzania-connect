@@ -63,7 +63,7 @@ export async function LiveDataSection({
       {/* Section header — section number, label, partial-data badge */}
       <header className="flex flex-col md:flex-row items-start md:items-end justify-between gap-4 mb-12">
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-3">
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-tanzania-600 dark:text-tanzania-400 mb-3">
             02 / Live · Refreshed every 30 min
           </p>
           <h2

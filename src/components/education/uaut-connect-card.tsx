@@ -14,11 +14,11 @@ export function UautConnectCard({ compact = false, className = '' }: UautConnect
       <div className={`rounded-2xl p-5 bg-gradient-to-br from-blue-900/90 via-kilimanjaro-950 to-kilimanjaro-900 text-white border border-tanzania-500/30 shadow-xl relative overflow-hidden ${className}`}>
         <div className="absolute -right-8 -top-8 w-28 h-28 bg-tanzania-500/20 rounded-full blur-2xl pointer-events-none" />
         <div className="flex items-center justify-between gap-3 mb-3">
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-[10px] font-black uppercase tracking-wider">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-black uppercase tracking-wider">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
             Round 2 Applications Open
           </span>
-          <span className="text-[10px] text-blue-200/80 font-mono">UAUT · Kigamboni</span>
+          <span className="text-xs text-blue-200/80 font-mono">UAUT · Kigamboni</span>
         </div>
 
         <h4 className="font-display text-base font-bold tracking-tight text-white mb-1.5">
@@ -78,7 +78,7 @@ export function UautConnectCard({ compact = false, className = '' }: UautConnect
               <GraduationCap className="w-5 h-5" />
             </div>
             <div>
-              <p className="text-[11px] font-black uppercase tracking-[0.2em] text-tanzania-400">
+              <p className="text-[13px] font-black uppercase tracking-[0.2em] text-tanzania-400">
                 Official Admissions Portal · UAUT Connect
               </p>
               <h3 className="font-display text-xl sm:text-2xl font-bold tracking-tight text-white">
@@ -110,7 +110,7 @@ export function UautConnectCard({ compact = false, className = '' }: UautConnect
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
                 <span>{item.title}</span>
               </div>
-              <p className="text-[11px] text-blue-200/70 leading-normal">
+              <p className="text-[13px] text-blue-200/70 leading-normal">
                 {item.desc}
               </p>
             </div>

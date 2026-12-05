@@ -4,6 +4,7 @@ import { ArrowLeft, BookOpen, ExternalLink, ShieldCheck } from "lucide-react";
 import { getSectorMeta, getAllSectorSlugs } from "@/lib/sector-metadata";
 import { JsonLd } from "@/components/json-ld";
 import { sectorArticleSchema, breadcrumbSchema } from "@/lib/schema";
+import { getSectorImage } from "@/lib/sector-images";
 import { Button } from "@/components/ui/button";
 
 interface PageProps {
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: PageProps) {
       siteName: "Tanzania Reach",
       title: meta.ogTitle,
       description: meta.ogDescription,
-      images: ["https://www.tanzaniareach.com/og-image.png"],
+      images: [{ url: getSectorImage(slug).url, alt: getSectorImage(slug).alt }],
     },
   };
 }

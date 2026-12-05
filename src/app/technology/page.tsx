@@ -42,8 +42,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: FEATURED_IMAGE,
-        width: 1200,
-        height: 630,
+        
         alt: "Tanzania Technology & Startups Ecosystem",
         type: "image/png",
       },
@@ -194,10 +193,10 @@ export default function TechnologyPage() {
           {/* Hero Content */}
           <div className="absolute inset-0 flex flex-col justify-end p-6 sm:p-10 md:p-12 z-20 space-y-4">
             <div className="flex items-center gap-2 flex-wrap">
-              <Badge className="bg-tanzania-500 text-white font-black uppercase tracking-wider text-[10px] px-3 py-1">
+              <Badge className="bg-tanzania-500 text-white font-black uppercase tracking-wider text-xs px-3 py-1">
                 Tech & Innovation
               </Badge>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-tanzania-300 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full border border-white/10">
+              <span className="text-xs font-bold uppercase tracking-widest text-tanzania-300 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full border border-white/10">
                 2026 Executive Briefing
               </span>
             </div>
@@ -220,19 +219,19 @@ export default function TechnologyPage() {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3 border-t border-white/10 max-w-3xl">
               <div>
                 <div className="text-lg md:text-xl font-black text-white">65M+</div>
-                <div className="text-[10px] uppercase tracking-wider text-tanzania-200/70 font-semibold">Active SIMs</div>
+                <div className="text-xs uppercase tracking-wider text-tanzania-200/70 font-semibold">Active SIMs</div>
               </div>
               <div>
                 <div className="text-lg md:text-xl font-black text-emerald-400">5 Cables</div>
-                <div className="text-[10px] uppercase tracking-wider text-tanzania-200/70 font-semibold">Subsea Fiber</div>
+                <div className="text-xs uppercase tracking-wider text-tanzania-200/70 font-semibold">Subsea Fiber</div>
               </div>
               <div>
                 <div className="text-lg md:text-xl font-black text-amber-400">$5.8B+</div>
-                <div className="text-[10px] uppercase tracking-wider text-tanzania-200/70 font-semibold">Mo. Mobile Money</div>
+                <div className="text-xs uppercase tracking-wider text-tanzania-200/70 font-semibold">Mo. Mobile Money</div>
               </div>
               <div>
                 <div className="text-lg md:text-xl font-black text-tanzania-400">0% Duty</div>
-                <div className="text-[10px] uppercase tracking-wider text-tanzania-200/70 font-semibold">TIC IT Equipment</div>
+                <div className="text-xs uppercase tracking-wider text-tanzania-200/70 font-semibold">TIC IT Equipment</div>
               </div>
             </div>
           </div>
@@ -266,7 +265,7 @@ export default function TechnologyPage() {
                   </div>
                   <div className="text-right">
                     <span className="text-xs font-black text-tanzania-600 dark:text-tanzania-400">{sec.stat}</span>
-                    <p className="text-[9px] uppercase tracking-wider text-kilimanjaro-400">{sec.statLabel}</p>
+                    <p className="text-xs uppercase tracking-wider text-kilimanjaro-400">{sec.statLabel}</p>
                   </div>
                 </div>
                 <h3 className="text-lg font-bold text-kilimanjaro-900 dark:text-white">{sec.name}</h3>
@@ -293,7 +292,7 @@ export default function TechnologyPage() {
               >
                 <div className="flex items-center justify-between flex-wrap gap-2">
                   <div className="flex items-center gap-2">
-                    <span className="px-2.5 py-1 rounded-md bg-tanzania-500/10 text-tanzania-600 dark:text-tanzania-400 text-[10px] font-black uppercase tracking-wider border border-tanzania-500/20">
+                    <span className="px-2.5 py-1 rounded-md bg-tanzania-500/10 text-tanzania-600 dark:text-tanzania-400 text-xs font-black uppercase tracking-wider border border-tanzania-500/20">
                       {tier.regulator}
                     </span>
                     <h3 className="text-base font-bold text-kilimanjaro-900 dark:text-white">{tier.name}</h3>
@@ -305,7 +304,7 @@ export default function TechnologyPage() {
                 <p className="text-xs text-kilimanjaro-700 dark:text-tanzania-200 leading-relaxed font-medium">
                   <strong className="text-kilimanjaro-900 dark:text-white">Scope: </strong>{tier.scope}
                 </p>
-                <p className="text-[11px] text-kilimanjaro-500 dark:text-tanzania-400 leading-relaxed">
+                <p className="text-[13px] text-kilimanjaro-500 dark:text-tanzania-400 leading-relaxed">
                   <strong>Requirements: </strong>{tier.compliance}
                 </p>
               </div>
@@ -335,7 +334,7 @@ export default function TechnologyPage() {
               >
                 <div className="flex items-center justify-between">
                   <h4 className="text-sm font-bold text-kilimanjaro-900 dark:text-white">{hub.name}</h4>
-                  <span className="text-[9px] font-bold uppercase tracking-wider text-tanzania-600 dark:text-tanzania-400 bg-tanzania-500/10 px-2 py-0.5 rounded">
+                  <span className="text-xs font-bold uppercase tracking-wider text-tanzania-600 dark:text-tanzania-400 bg-tanzania-500/10 px-2 py-0.5 rounded">
                     Active
                   </span>
                 </div>
@@ -346,7 +345,7 @@ export default function TechnologyPage() {
                 <p className="text-xs text-kilimanjaro-600 dark:text-tanzania-300 leading-relaxed">
                   {hub.focus}
                 </p>
-                <div className="text-[10px] text-kilimanjaro-400 dark:text-tanzania-400/60 font-semibold pt-1">
+                <div className="text-xs text-kilimanjaro-400 dark:text-tanzania-400/60 font-semibold pt-1">
                   Affiliation: {hub.affiliation}
                 </div>
               </div>

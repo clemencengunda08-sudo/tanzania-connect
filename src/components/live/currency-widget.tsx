@@ -65,7 +65,7 @@ function formatUpdated(iso: string): string {
 
 function FlatBadge() {
   return (
-    <span className="inline-flex items-center gap-1 rounded-full bg-tanzania-500/10 px-1.5 py-0.5 text-[10px] font-medium text-tanzania-700 dark:bg-white/10 dark:text-amber-200">
+    <span className="inline-flex items-center gap-1 rounded-full bg-tanzania-500/10 px-1.5 py-0.5 text-xs font-medium text-tanzania-700 dark:bg-white/10 dark:text-amber-200">
       <Minus className="size-2.5" aria-hidden="true" />
       live
     </span>
@@ -100,7 +100,7 @@ function RateCard({ code, name, flag, rate }: RateCardProps) {
               </span>
               <div className="leading-tight">
                 <p className="text-sm font-semibold text-kilimanjaro-900 dark:text-white">{code}</p>
-                <p className="text-[10px] uppercase tracking-wider text-kilimanjaro-600/80 dark:text-white/50">
+                <p className="text-xs uppercase tracking-wider text-kilimanjaro-600/80 dark:text-white/50">
                   {name}
                 </p>
               </div>
@@ -109,14 +109,14 @@ function RateCard({ code, name, flag, rate }: RateCardProps) {
           </div>
 
           <div className="mt-1 flex items-baseline gap-1.5">
-            <span className="text-[11px] text-kilimanjaro-600/80 dark:text-white/50">1 {code} =</span>
+            <span className="text-[13px] text-kilimanjaro-600/80 dark:text-white/50">1 {code} =</span>
             <span className="text-2xl font-bold tabular-nums text-tanzania-700 dark:text-amber-300">
               {formatRate(rate)}
             </span>
             <span className="text-xs font-semibold text-kilimanjaro-800 dark:text-white/80">TZS</span>
           </div>
 
-          <div className="mt-1 flex items-center gap-1 text-[10px] text-kilimanjaro-500 dark:text-white/40">
+          <div className="mt-1 flex items-center gap-1 text-xs text-kilimanjaro-500 dark:text-white/40">
             <ArrowRight className="size-2.5" aria-hidden="true" />
             <span>Bank of Tanzania reference</span>
           </div>
@@ -221,7 +221,7 @@ export default function CurrencyWidget({
           </h2>
         </div>
         {!isLoading && timestamp ? (
-          <div className="flex items-center gap-1.5 text-[11px] text-kilimanjaro-600 dark:text-white/50">
+          <div className="flex items-center gap-1.5 text-[13px] text-kilimanjaro-600 dark:text-white/50">
             <Calendar className="size-3.5" aria-hidden="true" />
             <time
               dateTime={timestamp}
