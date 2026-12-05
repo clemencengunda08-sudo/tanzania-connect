@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Globe, ChevronDown } from 'lucide-react';
 import { ThemeToggle } from '@/components/theme-toggle';
@@ -54,6 +54,8 @@ export function GlobalNav() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
+  const drawerRef = useRef<HTMLElement>(null);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     setMounted(true);
@@ -62,6 +64,32 @@ export function GlobalNav() {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  // Keep keyboard focus inside the mobile drawer and restore it when dismissed.
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const drawer = drawerRef.current;
+    const focusable = () => Array.from(drawer?.querySelectorAll<HTMLElement>('a[href], button:not([disabled])') ?? []);
+    focusable()[0]?.focus();
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') { event.preventDefault(); setMobileOpen(false); }
+      if (event.key !== 'Tab') return;
+      const items = focusable();
+      if (!items.length) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener('keydown', onKeyDown);
+      menuButtonRef.current?.focus();
+    };
+  }, [mobileOpen]);
 
   const isScrolled = mounted && scrolled;
 
@@ -110,7 +138,7 @@ export function GlobalNav() {
           </Link>
 
           {/* === DESKTOP LINKS === */}
-          <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1">
+          <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-0.5 xl:gap-1">
             {NAV_LINKS.map((link) => {
               const isActive = pathname === link.href;
               return (
@@ -119,9 +147,14 @@ export function GlobalNav() {
                   className="relative"
                   onMouseEnter={() => link.children && setOpenMenu(link.href)}
                   onMouseLeave={() => setOpenMenu(null)}
+                  onFocus={() => link.children && setOpenMenu(link.href)}
+                  onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setOpenMenu(null); }}
+                  onKeyDown={(event) => { if (event.key === 'Escape') { setOpenMenu(null); (event.currentTarget.querySelector('a') as HTMLElement | null)?.focus(); } }}
                 >
                   <Link
                     href={link.href}
+                    aria-current={isActive ? 'page' : undefined}
+                    onClick={() => setOpenMenu(null)}
                     className={cn(
                       'group flex items-center gap-1 rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-all',
                       isScrolled
@@ -203,6 +236,7 @@ export function GlobalNav() {
 
             <button
               type="button"
+              ref={menuButtonRef}
               onClick={() => setMobileOpen((v) => !v)}
               className={cn(
                 'lg:hidden inline-flex h-9 w-9 items-center justify-center rounded-full border transition-all',
@@ -210,8 +244,9 @@ export function GlobalNav() {
                   ? 'border-slate-200 bg-slate-100 text-slate-800 dark:border-white/10 dark:bg-white/5 dark:text-white'
                   : 'border-white/20 bg-white/10 text-white'
               )}
-              aria-label="Toggle menu"
+              aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={mobileOpen}
+              aria-controls="mobile-navigation"
             >
               {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
@@ -234,11 +269,16 @@ export function GlobalNav() {
               onClick={() => setMobileOpen(false)}
             />
             <motion.nav
+              id="mobile-navigation"
+              ref={drawerRef}
+              role="dialog"
+              aria-modal="true"
+              aria-label="Mobile navigation"
               initial={{ x: '100%' }}
               animate={{ x: 0 }}
               exit={{ x: '100%' }}
               transition={{ type: 'spring', damping: 30, stiffness: 280 }}
-              className="absolute right-0 top-0 h-full w-[85%] max-w-sm overflow-y-auto bg-kilimanjaro-950 p-6 pt-20 border-l border-white/10 shadow-2xl"
+              className="absolute right-0 top-0 h-full w-[90%] max-w-sm overflow-y-auto bg-kilimanjaro-950 px-6 pb-10 pt-8 border-l border-white/10 shadow-2xl"
             >
               <div className="flex items-center justify-between pb-6 mb-4 border-b border-white/10">
                 <div className="flex items-center gap-2.5">
@@ -264,6 +304,7 @@ export function GlobalNav() {
                   <div key={link.href} className="border-b border-white/5">
                     <Link
                       href={link.href}
+                      onClick={() => setMobileOpen(false)}
                       className={cn(
                         'block py-3 text-base font-semibold transition-colors',
                         pathname === link.href ? 'text-tanzania-400' : 'text-white/90 hover:text-white'
@@ -277,7 +318,8 @@ export function GlobalNav() {
                           <Link
                             key={child.href}
                             href={child.href}
-                            className="block py-1 text-xs text-white/70 hover:text-tanzania-300 transition-colors"
+                            onClick={() => setMobileOpen(false)}
+                            className="block py-2 text-sm text-white/70 hover:text-tanzania-300 transition-colors"
                           >
                             {child.label}
                           </Link>
@@ -290,6 +332,7 @@ export function GlobalNav() {
                   <div key={link.href} className="border-b border-white/5">
                     <Link
                       href={link.href}
+                      onClick={() => setMobileOpen(false)}
                       className="block py-3 text-base font-semibold text-white/70 hover:text-white"
                     >
                       {link.label}

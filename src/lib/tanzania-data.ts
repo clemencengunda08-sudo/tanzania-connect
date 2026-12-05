@@ -58,7 +58,7 @@ export function getSectorUrl(slug: string): string {
     banking: "/banking",
     healthcare: "/healthcare",
     energy: "/infrastructure", // Map energy to infrastructure
-    technology: "/infrastructure", // Map technology to infrastructure
+    technology: "/technology",
     education: "/guides", // No separate static page, maps to Guides index
     wildlife: "/wildlife",
     culture: "/culture",
