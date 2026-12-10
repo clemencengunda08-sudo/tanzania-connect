@@ -13,17 +13,20 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://apis.google.com https://us-assets.i.posthog.com https://us.i.posthog.com https://*.posthog.com",
+      // Note: keep in sync with the Content-Security-Policy in vercel.json (platform-edge copy).
+      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://apis.google.com",
       "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
       "font-src 'self' https://fonts.gstatic.com",
-      "img-src 'self' data: blob: https://res.cloudinary.com https://firebasestorage.googleapis.com https://lh3.googleusercontent.com https://storage.googleapis.com https://images.unsplash.com https://picsum.photos https://upload.wikimedia.org https://*.spline.design https://my.spline.design https://*.posthog.com",
-      "connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.cloudfunctions.net https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com wss://*.firebaseio.com https://*.spline.design https://my.spline.design https://us.i.posthog.com https://us-assets.i.posthog.com https://*.posthog.com",
+      "img-src 'self' data: blob: https://res.cloudinary.com https://firebasestorage.googleapis.com https://lh3.googleusercontent.com https://storage.googleapis.com https://images.unsplash.com https://picsum.photos https://upload.wikimedia.org https://*.spline.design https://my.spline.design",
+      "connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.cloudfunctions.net https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com wss://*.firebaseio.com https://*.spline.design https://my.spline.design",
       "frame-src 'self' https://*.firebaseapp.com https://accounts.google.com https://my.spline.design https://*.spline.design",
       "media-src 'self' data: blob:",
+      "object-src 'none'",
       "worker-src 'self' blob:",
       "manifest-src 'self'",
       "base-uri 'self'",
       "form-action 'self'",
+      "frame-ancestors 'none'",
     ].join("; "),
   },
 ];
