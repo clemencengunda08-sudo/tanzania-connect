@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Globe, ChevronDown } from 'lucide-react';
 import { ThemeToggle } from '@/components/theme-toggle';
+import { GlobalSearch } from '@/components/global-search';
 import { cn } from '@/lib/utils';
 
 const NAV_LINKS = [
@@ -71,7 +72,7 @@ export function GlobalNav() {
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     const drawer = drawerRef.current;
-    const focusable = () => Array.from(drawer?.querySelectorAll<HTMLElement>('a[href], button:not([disabled])') ?? []);
+    const focusable = () => Array.from(drawer?.querySelectorAll<HTMLElement>('a[href], button:not([disabled]), input:not([disabled])') ?? []);
     focusable()[0]?.focus();
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') { event.preventDefault(); setMobileOpen(false); }
@@ -121,7 +122,7 @@ export function GlobalNav() {
             >
               TR
             </div>
-            <div className="flex flex-col leading-none">
+            <div className="hidden min-[380px]:flex flex-col leading-none">
               <span className={cn(
                 'text-xs font-bold uppercase tracking-[0.18em]',
                 isScrolled ? 'text-tanzania-600 dark:text-tanzania-400' : 'text-tanzania-300'
@@ -211,10 +212,16 @@ export function GlobalNav() {
 
           {/* === RIGHT CTAs === */}
           <div className="flex items-center gap-2 shrink-0">
+            <GlobalSearch
+              variant="bar"
+              scrolled={isScrolled}
+              className="w-20 sm:w-40 lg:w-40 xl:w-56 shrink-0"
+            />
+
             <Link
               href="/about"
               className={cn(
-                'hidden md:flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] font-semibold border transition-all',
+                'hidden xl:flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] font-semibold border transition-all',
                 isScrolled
                   ? 'border-slate-200 bg-slate-100/80 text-slate-700 hover:bg-slate-200/80 hover:text-slate-950 dark:border-white/10 dark:bg-white/5 dark:text-white/80 dark:hover:bg-white/10 dark:hover:text-white'
                   : 'border-white/20 bg-white/10 text-white/90 hover:bg-white/20 hover:text-white'
@@ -297,6 +304,10 @@ export function GlobalNav() {
                 >
                   <X className="w-5 h-5" />
                 </button>
+              </div>
+
+              <div className="mb-5">
+                <GlobalSearch variant="drawer" />
               </div>
 
               <div className="space-y-1">

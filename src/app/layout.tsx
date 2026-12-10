@@ -13,8 +13,8 @@ import { MaintenanceBanner } from '@/components/maintenance-banner';
 import { DisclaimerBar } from '@/components/disclaimer-bar';
 import { Footer } from '@/components/footer';
 import { GlobalNav } from '@/components/premium/global-nav';
-import { PostHogProvider } from '@/components/analytics/posthog-provider';
 import { ClientWidgets } from '@/components/client-widgets';
+import { Analytics } from '@vercel/analytics/next';
 import {
   organizationSchema,
   websiteSchema,
@@ -125,8 +125,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           disableTransitionOnChange
           themes={["light", "dark"]}
         >
-          <PostHogProvider>
-            <ProtectionProvider>
+          <ProtectionProvider>
               <ToastProvider>
                 <a 
                   href="#main" 
@@ -149,8 +148,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 <Toaster />
               </ToastProvider>
             </ProtectionProvider>
-          </PostHogProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
